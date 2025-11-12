@@ -1,0 +1,1001 @@
+ID,TITLE,GENRES,CAST,DIRECTOR,LANGUAGE,POPULARITY,VOTE_AVERAGE,VOTE_COUNT
+1,Gully Boy 1,Drama,"Aamir Khan, Ranveer Singh",Zoya Akhtar,Hindi,61.16,8.3,9035
+2,Dangal 2,Sports,"Aamir Khan, Priyanka Chopra",Karan Johar,Hindi,60.93,7.3,534
+3,Bajrangi Bhaijaan 3,Comedy,"Alia Bhatt, Katrina Kaif",Zoya Akhtar,Hindi,72.46,6.3,206
+4,Barfi! 4,Historical,"Katrina Kaif, Kareena Kapoor",Farhan Akhtar,Hindi,57.77,9.3,5614
+5,Dangal 5,Drama,"Katrina Kaif, Shah Rukh Khan",Sanjay Leela Bhansali,Hindi,92.37,7.7,811
+6,Queen 6,Adventure,"Alia Bhatt, Shah Rukh Khan",Ashutosh Gowariker,Hindi,53.94,6.3,6025
+7,Swades 7,Comedy,"Shah Rukh Khan, Aamir Khan",Zoya Akhtar,Hindi,88.65,9.4,3914
+8,Taare Zameen Par 8,Drama,"Katrina Kaif, Ranveer Singh",Kabir Khan,Hindi,81.78,6.6,6165
+9,PK 9,Comedy,"Ranveer Singh, Shah Rukh Khan",Imtiaz Ali,Hindi,81.75,7.4,4110
+10,Lagaan 10,Adventure,"Katrina Kaif, Ranveer Singh",Anurag Kashyap,Hindi,60.98,6.5,1016
+11,3 Idiots 11,Action,"Kareena Kapoor, Katrina Kaif",Farhan Akhtar,Hindi,53.31,9.1,9392
+12,Zindagi Na Milegi Dobara 12,Biography,"Ranbir Kapoor, Deepika Padukone",Ashutosh Gowariker,Hindi,94.23,7.9,2440
+13,Andaz Apna Apna 13,Historical,"Ranbir Kapoor, Alia Bhatt",Anurag Kashyap,Hindi,63.14,7.6,9660
+14,Chak De! India 14,Biography,"Ranbir Kapoor, Salman Khan",Anurag Kashyap,Hindi,74.68,8.4,1896
+15,Lagaan 15,Historical,"Katrina Kaif, Shah Rukh Khan",Ashutosh Gowariker,Hindi,69.08,9.5,8769
+16,Andaz Apna Apna 16,Musical,"Aamir Khan, Shah Rukh Khan",Anurag Kashyap,Hindi,87.54,8.5,5673
+17,Dangal 17,Romance,"Katrina Kaif, Salman Khan",Kabir Khan,Hindi,50.16,8.2,4415
+18,Bajrangi Bhaijaan 18,Historical,"Alia Bhatt, Shah Rukh Khan",Farhan Akhtar,Hindi,92.08,7.3,3358
+19,Lagaan 19,Biography,"Salman Khan, Alia Bhatt",Anurag Kashyap,Hindi,95.92,7.7,8105
+20,Sholay 20,Drama,"Kareena Kapoor, Ranveer Singh",Zoya Akhtar,Hindi,52.9,9,1390
+21,Dangal 21,Adventure,"Shah Rukh Khan, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,56.42,7.1,9107
+22,Lagaan 22,Romance,"Alia Bhatt, Katrina Kaif",Zoya Akhtar,Hindi,96.45,8.4,3395
+23,Queen 23,Romance,"Katrina Kaif, Kareena Kapoor",Kabir Khan,Hindi,94.98,7,4161
+24,3 Idiots 24,Drama,"Kareena Kapoor, Aamir Khan",Imtiaz Ali,Hindi,77.7,7.6,217
+25,Dangal 25,Action,"Ranbir Kapoor, Shah Rukh Khan",Rajkumar Hirani,Hindi,92.98,5.3,3999
+26,Andaz Apna Apna 26,Adventure,"Ranbir Kapoor, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,86.17,9,9540
+27,Dilwale Dulhania Le Jayenge 27,Comedy,"Deepika Padukone, Katrina Kaif",Zoya Akhtar,Hindi,54.72,8,5904
+28,Chak De! India 28,Sports,"Deepika Padukone, Aamir Khan",Karan Johar,Hindi,53.03,8.3,1890
+29,3 Idiots 29,Comedy,"Ranbir Kapoor, Alia Bhatt",Kabir Khan,Hindi,57.01,5.8,7679
+30,3 Idiots 30,Drama,"Deepika Padukone, Alia Bhatt",Karan Johar,Hindi,52.53,9.5,341
+31,Dangal 31,Comedy,"Salman Khan, Katrina Kaif",Kabir Khan,Hindi,74.07,8.9,1060
+32,Lagaan 32,Sports,"Aamir Khan, Katrina Kaif",Farhan Akhtar,Hindi,96.33,8.5,4773
+33,Chak De! India 33,Musical,"Deepika Padukone, Salman Khan",Zoya Akhtar,Hindi,64.84,9.4,9589
+34,Queen 34,Musical,"Aamir Khan, Kareena Kapoor",Rajkumar Hirani,Hindi,52.51,7.1,8801
+35,Lagaan 35,Action,"Alia Bhatt, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,53.43,5.3,3953
+36,Chak De! India 36,Drama,"Priyanka Chopra, Ranbir Kapoor",Imtiaz Ali,Hindi,79.73,7.8,6968
+37,Gully Boy 37,Musical,"Kareena Kapoor, Ranveer Singh",Zoya Akhtar,Hindi,83.49,6.4,4451
+38,Chak De! India 38,Historical,"Ranveer Singh, Deepika Padukone",Sanjay Leela Bhansali,Hindi,96.45,9.2,252
+39,Dilwale Dulhania Le Jayenge 39,Drama,"Shah Rukh Khan, Alia Bhatt",Zoya Akhtar,Hindi,75.29,5.6,5818
+40,Zindagi Na Milegi Dobara 40,Drama,"Ranbir Kapoor, Kareena Kapoor",Farhan Akhtar,Hindi,57.89,8.8,5056
+41,Swades 41,Musical,"Aamir Khan, Alia Bhatt",Farhan Akhtar,Hindi,96.59,5.5,2300
+42,Andaz Apna Apna 42,Drama,"Shah Rukh Khan, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,63.62,7.7,5717
+43,3 Idiots 43,Romance,"Alia Bhatt, Deepika Padukone",Farhan Akhtar,Hindi,95.27,8.8,1612
+44,Gully Boy 44,Sports,"Ranveer Singh, Aamir Khan",Rajkumar Hirani,Hindi,66.68,5.6,4391
+45,Lagaan 45,Adventure,"Alia Bhatt, Katrina Kaif",Anurag Kashyap,Hindi,50.48,5.3,2542
+46,Bajrangi Bhaijaan 46,Action,"Kareena Kapoor, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,71.49,5.2,6074
+47,Zindagi Na Milegi Dobara 47,Action,"Kareena Kapoor, Ranbir Kapoor",Zoya Akhtar,Hindi,83.35,6.6,9273
+48,Zindagi Na Milegi Dobara 48,Sports,"Priyanka Chopra, Salman Khan",Zoya Akhtar,Hindi,93.23,9.4,3000
+49,Zindagi Na Milegi Dobara 49,Sports,"Aamir Khan, Salman Khan",Sanjay Leela Bhansali,Hindi,89.12,6.9,4165
+50,Andaz Apna Apna 50,Historical,"Shah Rukh Khan, Katrina Kaif",Rajkumar Hirani,Hindi,92.93,6,7641
+51,PK 51,Romance,"Ranbir Kapoor, Priyanka Chopra",Rajkumar Hirani,Hindi,83,6.8,4664
+52,Taare Zameen Par 52,Drama,"Ranveer Singh, Kareena Kapoor",Anurag Kashyap,Hindi,69.98,9.4,8885
+53,PK 53,Action,"Shah Rukh Khan, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,79.03,9.4,726
+54,Dangal 54,Sports,"Kareena Kapoor, Priyanka Chopra",Ashutosh Gowariker,Hindi,80.31,7.3,6411
+55,Zindagi Na Milegi Dobara 55,Comedy,"Ranveer Singh, Aamir Khan",Ashutosh Gowariker,Hindi,50.08,9.2,8921
+56,Gully Boy 56,Comedy,"Kareena Kapoor, Katrina Kaif",Karan Johar,Hindi,97.44,9.1,5243
+57,Gully Boy 57,Drama,"Ranveer Singh, Alia Bhatt",Farhan Akhtar,Hindi,83.34,6.5,4944
+58,Bajrangi Bhaijaan 58,Historical,"Ranbir Kapoor, Katrina Kaif",Ashutosh Gowariker,Hindi,83.87,9.1,9424
+59,Andaz Apna Apna 59,Sports,"Alia Bhatt, Aamir Khan",Farhan Akhtar,Hindi,64.35,6.9,9602
+60,Swades 60,Biography,"Deepika Padukone, Priyanka Chopra",Kabir Khan,Hindi,83.78,7.3,2880
+61,Gully Boy 61,Drama,"Ranveer Singh, Alia Bhatt",Imtiaz Ali,Hindi,66.76,8.7,3948
+62,Gully Boy 62,Romance,"Ranbir Kapoor, Priyanka Chopra",Rakesh Omprakash Mehra,Hindi,51.22,6.1,7884
+63,Swades 63,Drama,"Deepika Padukone, Katrina Kaif",Imtiaz Ali,Hindi,59.72,8.1,8199
+64,Chak De! India 64,Comedy,"Salman Khan, Aamir Khan",Karan Johar,Hindi,88.92,6,8586
+65,Dilwale Dulhania Le Jayenge 65,Action,"Alia Bhatt, Ranbir Kapoor",Karan Johar,Hindi,72.82,8.6,8802
+66,Bajrangi Bhaijaan 66,Biography,"Deepika Padukone, Alia Bhatt",Ashutosh Gowariker,Hindi,91.53,7.5,2707
+67,Queen 67,Adventure,"Deepika Padukone, Ranveer Singh",Zoya Akhtar,Hindi,91.99,6.2,8640
+68,Dilwale Dulhania Le Jayenge 68,Comedy,"Ranveer Singh, Deepika Padukone",Karan Johar,Hindi,85.68,6.1,5602
+69,PK 69,Musical,"Shah Rukh Khan, Salman Khan",Rakesh Omprakash Mehra,Hindi,61.56,8.1,3605
+70,Dangal 70,Sports,"Katrina Kaif, Kareena Kapoor",Anurag Kashyap,Hindi,73.3,5.3,6983
+71,Chak De! India 71,Action,"Priyanka Chopra, Katrina Kaif",Kabir Khan,Hindi,50.29,6.6,6489
+72,Taare Zameen Par 72,Sports,"Alia Bhatt, Priyanka Chopra",Imtiaz Ali,Hindi,94.89,7.2,4571
+73,Chak De! India 73,Adventure,"Aamir Khan, Katrina Kaif",Sanjay Leela Bhansali,Hindi,83.44,8.6,2804
+74,Taare Zameen Par 74,Adventure,"Salman Khan, Alia Bhatt",Rajkumar Hirani,Hindi,95.35,7.7,544
+75,Dangal 75,Sports,"Salman Khan, Deepika Padukone",Rakesh Omprakash Mehra,Hindi,52.51,6.7,3567
+76,Dilwale Dulhania Le Jayenge 76,Biography,"Kareena Kapoor, Katrina Kaif",Farhan Akhtar,Hindi,87.6,8.7,4233
+77,Taare Zameen Par 77,Drama,"Deepika Padukone, Aamir Khan",Anurag Kashyap,Hindi,52.6,9.3,3773
+78,Gully Boy 78,Drama,"Aamir Khan, Priyanka Chopra",Zoya Akhtar,Hindi,59.97,5.1,2596
+79,3 Idiots 79,Historical,"Deepika Padukone, Shah Rukh Khan",Imtiaz Ali,Hindi,97.39,7.1,4298
+80,Barfi! 80,Biography,"Salman Khan, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,98.24,5.5,520
+81,Zindagi Na Milegi Dobara 81,Romance,"Priyanka Chopra, Katrina Kaif",Ashutosh Gowariker,Hindi,97.07,5.9,9800
+82,Queen 82,Comedy,"Shah Rukh Khan, Ranveer Singh",Imtiaz Ali,Hindi,90.28,8.6,9372
+83,Barfi! 83,Action,"Kareena Kapoor, Alia Bhatt",Ashutosh Gowariker,Hindi,83.08,5.3,5690
+84,Sholay 84,Sports,"Deepika Padukone, Shah Rukh Khan",Ashutosh Gowariker,Hindi,98.04,7.9,7632
+85,Queen 85,Historical,"Katrina Kaif, Salman Khan",Anurag Kashyap,Hindi,98.27,6.2,8917
+86,Barfi! 86,Adventure,"Deepika Padukone, Katrina Kaif",Imtiaz Ali,Hindi,63.42,8.8,1519
+87,Andaz Apna Apna 87,Adventure,"Ranbir Kapoor, Deepika Padukone",Imtiaz Ali,Hindi,80.52,6.7,570
+88,Dilwale Dulhania Le Jayenge 88,Biography,"Salman Khan, Deepika Padukone",Zoya Akhtar,Hindi,67.74,6.2,4681
+89,Zindagi Na Milegi Dobara 89,Romance,"Alia Bhatt, Aamir Khan",Anurag Kashyap,Hindi,97.4,5.4,6758
+90,Dilwale Dulhania Le Jayenge 90,Musical,"Ranbir Kapoor, Deepika Padukone",Kabir Khan,Hindi,72.41,5.1,4920
+91,3 Idiots 91,Sports,"Ranbir Kapoor, Ranveer Singh",Imtiaz Ali,Hindi,68.45,7.5,5732
+92,Chak De! India 92,Musical,"Kareena Kapoor, Priyanka Chopra",Kabir Khan,Hindi,63.55,6.1,2076
+93,Queen 93,Comedy,"Kareena Kapoor, Shah Rukh Khan",Anurag Kashyap,Hindi,97.54,8.1,3238
+94,3 Idiots 94,Adventure,"Ranveer Singh, Alia Bhatt",Imtiaz Ali,Hindi,64.15,5.5,3280
+95,Andaz Apna Apna 95,Comedy,"Kareena Kapoor, Salman Khan",Farhan Akhtar,Hindi,50.71,7.4,4594
+96,Sholay 96,Action,"Alia Bhatt, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,81.89,8.4,1780
+97,Taare Zameen Par 97,Action,"Priyanka Chopra, Ranveer Singh",Kabir Khan,Hindi,73.94,6.5,941
+98,Andaz Apna Apna 98,Adventure,"Shah Rukh Khan, Priyanka Chopra",Ashutosh Gowariker,Hindi,74.59,7.6,978
+99,Lagaan 99,Historical,"Priyanka Chopra, Ranveer Singh",Karan Johar,Hindi,99.7,5.5,6918
+100,Swades 100,Comedy,"Alia Bhatt, Katrina Kaif",Kabir Khan,Hindi,95.43,6.3,9742
+101,Chak De! India 101,Romance,"Priyanka Chopra, Aamir Khan",Imtiaz Ali,Hindi,98.01,5.4,3504
+102,Gully Boy 102,Comedy,"Ranveer Singh, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,61.99,7.5,2664
+103,Sholay 103,Sports,"Deepika Padukone, Priyanka Chopra",Farhan Akhtar,Hindi,51.63,6.3,4732
+104,Queen 104,Adventure,"Shah Rukh Khan, Ranbir Kapoor",Farhan Akhtar,Hindi,89.39,7.8,3341
+105,Chak De! India 105,Drama,"Alia Bhatt, Ranbir Kapoor",Rakesh Omprakash Mehra,Hindi,95.42,8.7,1269
+106,Sholay 106,Historical,"Ranveer Singh, Priyanka Chopra",Kabir Khan,Hindi,56.22,8.1,6694
+107,Andaz Apna Apna 107,Musical,"Alia Bhatt, Deepika Padukone",Kabir Khan,Hindi,54.02,5.2,7178
+108,Queen 108,Biography,"Priyanka Chopra, Ranveer Singh",Rajkumar Hirani,Hindi,54.57,9.3,9524
+109,Swades 109,Action,"Ranveer Singh, Aamir Khan",Rakesh Omprakash Mehra,Hindi,73.53,7.9,4657
+110,Lagaan 110,Sports,"Deepika Padukone, Shah Rukh Khan",Kabir Khan,Hindi,67.4,6.5,1813
+111,Taare Zameen Par 111,Historical,"Kareena Kapoor, Katrina Kaif",Kabir Khan,Hindi,64.41,9.3,9112
+112,Sholay 112,Adventure,"Shah Rukh Khan, Kareena Kapoor",Farhan Akhtar,Hindi,66.16,9.4,6722
+113,Taare Zameen Par 113,Musical,"Aamir Khan, Alia Bhatt",Kabir Khan,Hindi,70.66,5.8,6027
+114,Swades 114,Adventure,"Deepika Padukone, Aamir Khan",Zoya Akhtar,Hindi,63.35,5.6,4819
+115,Dilwale Dulhania Le Jayenge 115,Adventure,"Shah Rukh Khan, Aamir Khan",Imtiaz Ali,Hindi,89.97,8.2,5191
+116,Bajrangi Bhaijaan 116,Action,"Alia Bhatt, Katrina Kaif",Karan Johar,Hindi,61.24,8.8,1958
+117,Dilwale Dulhania Le Jayenge 117,Drama,"Salman Khan, Deepika Padukone",Farhan Akhtar,Hindi,75.44,6.2,8005
+118,Dilwale Dulhania Le Jayenge 118,Comedy,"Deepika Padukone, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,69.18,9.1,8427
+119,Queen 119,Historical,"Shah Rukh Khan, Ranveer Singh",Ashutosh Gowariker,Hindi,66.99,8.5,4477
+120,Taare Zameen Par 120,Action,"Ranveer Singh, Priyanka Chopra",Imtiaz Ali,Hindi,79,8,2534
+121,Dilwale Dulhania Le Jayenge 121,Musical,"Deepika Padukone, Kareena Kapoor",Sanjay Leela Bhansali,Hindi,77.6,7.4,7560
+122,Zindagi Na Milegi Dobara 122,Biography,"Ranbir Kapoor, Priyanka Chopra",Imtiaz Ali,Hindi,69.15,8.9,6830
+123,Sholay 123,Biography,"Deepika Padukone, Katrina Kaif",Ashutosh Gowariker,Hindi,99.42,8.6,2592
+124,Dilwale Dulhania Le Jayenge 124,Action,"Salman Khan, Alia Bhatt",Imtiaz Ali,Hindi,66.6,5.5,7313
+125,Dangal 125,Musical,"Deepika Padukone, Aamir Khan",Rakesh Omprakash Mehra,Hindi,70.5,7.9,2629
+126,Dangal 126,Adventure,"Ranveer Singh, Kareena Kapoor",Imtiaz Ali,Hindi,84.64,7.9,5483
+127,Taare Zameen Par 127,Musical,"Katrina Kaif, Kareena Kapoor",Kabir Khan,Hindi,93.62,5.2,1221
+128,3 Idiots 128,Romance,"Ranbir Kapoor, Shah Rukh Khan",Ashutosh Gowariker,Hindi,98.92,8.4,1746
+129,Dilwale Dulhania Le Jayenge 129,Historical,"Ranveer Singh, Aamir Khan",Rajkumar Hirani,Hindi,66.22,5.3,5973
+130,PK 130,Sports,"Salman Khan, Ranbir Kapoor",Anurag Kashyap,Hindi,70.6,8.1,3050
+131,Lagaan 131,Historical,"Shah Rukh Khan, Katrina Kaif",Imtiaz Ali,Hindi,84.16,7.2,9654
+132,Lagaan 132,Comedy,"Deepika Padukone, Ranveer Singh",Kabir Khan,Hindi,62.77,5,7722
+133,Zindagi Na Milegi Dobara 133,Romance,"Alia Bhatt, Salman Khan",Karan Johar,Hindi,72.09,6.6,9726
+134,Andaz Apna Apna 134,Sports,"Ranveer Singh, Deepika Padukone",Farhan Akhtar,Hindi,59.96,6.7,8016
+135,Dangal 135,Comedy,"Katrina Kaif, Kareena Kapoor",Imtiaz Ali,Hindi,64.79,8.1,459
+136,Taare Zameen Par 136,Sports,"Ranveer Singh, Aamir Khan",Imtiaz Ali,Hindi,93.25,8.5,903
+137,Zindagi Na Milegi Dobara 137,Adventure,"Ranveer Singh, Ranbir Kapoor",Imtiaz Ali,Hindi,90.1,6,3215
+138,Swades 138,Romance,"Salman Khan, Shah Rukh Khan",Rajkumar Hirani,Hindi,65.45,7,9595
+139,PK 139,Historical,"Shah Rukh Khan, Ranveer Singh",Sanjay Leela Bhansali,Hindi,87.37,5.8,2265
+140,Barfi! 140,Musical,"Kareena Kapoor, Alia Bhatt",Anurag Kashyap,Hindi,95.67,8.7,4310
+141,Zindagi Na Milegi Dobara 141,Adventure,"Ranveer Singh, Kareena Kapoor",Karan Johar,Hindi,73.42,5.3,3796
+142,Taare Zameen Par 142,Sports,"Alia Bhatt, Kareena Kapoor",Karan Johar,Hindi,89.53,5.1,8891
+143,Dangal 143,Adventure,"Kareena Kapoor, Ranveer Singh",Imtiaz Ali,Hindi,69.05,7.9,6186
+144,Dangal 144,Comedy,"Deepika Padukone, Aamir Khan",Imtiaz Ali,Hindi,94.21,7.5,3726
+145,Gully Boy 145,Drama,"Deepika Padukone, Ranveer Singh",Ashutosh Gowariker,Hindi,55.83,5.2,709
+146,Andaz Apna Apna 146,Adventure,"Shah Rukh Khan, Priyanka Chopra",Zoya Akhtar,Hindi,94.36,5.6,7532
+147,PK 147,Musical,"Katrina Kaif, Salman Khan",Ashutosh Gowariker,Hindi,82.75,8.8,6786
+148,Andaz Apna Apna 148,Action,"Kareena Kapoor, Ranbir Kapoor",Kabir Khan,Hindi,72.23,6.1,6042
+149,Dangal 149,Biography,"Alia Bhatt, Kareena Kapoor",Rajkumar Hirani,Hindi,69.91,5.9,2101
+150,Taare Zameen Par 150,Adventure,"Shah Rukh Khan, Ranbir Kapoor",Imtiaz Ali,Hindi,98.55,5.2,5564
+151,3 Idiots 151,Historical,"Priyanka Chopra, Ranbir Kapoor",Karan Johar,Hindi,91.49,7.5,9707
+152,3 Idiots 152,Comedy,"Kareena Kapoor, Salman Khan",Imtiaz Ali,Hindi,50.14,8.9,2470
+153,Lagaan 153,Musical,"Ranveer Singh, Salman Khan",Karan Johar,Hindi,83.05,5.1,343
+154,PK 154,Comedy,"Priyanka Chopra, Kareena Kapoor",Rajkumar Hirani,Hindi,58.71,5.2,6997
+155,Bajrangi Bhaijaan 155,Drama,"Shah Rukh Khan, Deepika Padukone",Kabir Khan,Hindi,88.9,7.3,1886
+156,Dilwale Dulhania Le Jayenge 156,Musical,"Ranbir Kapoor, Aamir Khan",Anurag Kashyap,Hindi,65.08,7.9,610
+157,Sholay 157,Adventure,"Katrina Kaif, Priyanka Chopra",Karan Johar,Hindi,74.51,9.1,1304
+158,Zindagi Na Milegi Dobara 158,Drama,"Kareena Kapoor, Salman Khan",Karan Johar,Hindi,56.31,7.8,9690
+159,Bajrangi Bhaijaan 159,Biography,"Katrina Kaif, Alia Bhatt",Farhan Akhtar,Hindi,72.69,7.7,1724
+160,Barfi! 160,Drama,"Alia Bhatt, Ranbir Kapoor",Ashutosh Gowariker,Hindi,72.58,6,5653
+161,Taare Zameen Par 161,Adventure,"Katrina Kaif, Priyanka Chopra",Karan Johar,Hindi,65.63,6.4,4276
+162,PK 162,Historical,"Deepika Padukone, Shah Rukh Khan",Karan Johar,Hindi,91.59,5.4,1682
+163,Queen 163,Biography,"Salman Khan, Alia Bhatt",Rajkumar Hirani,Hindi,79.32,7.5,5500
+164,Gully Boy 164,Drama,"Katrina Kaif, Kareena Kapoor",Ashutosh Gowariker,Hindi,93.4,8.2,4812
+165,Swades 165,Romance,"Kareena Kapoor, Shah Rukh Khan",Imtiaz Ali,Hindi,75.37,5.7,8000
+166,3 Idiots 166,Drama,"Kareena Kapoor, Alia Bhatt",Sanjay Leela Bhansali,Hindi,55.74,6.3,3805
+167,Barfi! 167,Sports,"Alia Bhatt, Priyanka Chopra",Rajkumar Hirani,Hindi,80.45,8,4481
+168,Sholay 168,Historical,"Ranveer Singh, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,67.55,5.8,2447
+169,Swades 169,Sports,"Shah Rukh Khan, Salman Khan",Rajkumar Hirani,Hindi,54.59,7.4,6263
+170,Chak De! India 170,Adventure,"Kareena Kapoor, Salman Khan",Sanjay Leela Bhansali,Hindi,65.58,6.5,9399
+171,Swades 171,Drama,"Aamir Khan, Salman Khan",Rakesh Omprakash Mehra,Hindi,87.72,5.2,1436
+172,Andaz Apna Apna 172,Adventure,"Katrina Kaif, Deepika Padukone",Imtiaz Ali,Hindi,72.1,6.2,8494
+173,Dangal 173,Biography,"Katrina Kaif, Shah Rukh Khan",Farhan Akhtar,Hindi,83.91,7.7,8733
+174,Gully Boy 174,Romance,"Aamir Khan, Ranbir Kapoor",Ashutosh Gowariker,Hindi,99.22,5.2,3449
+175,Andaz Apna Apna 175,Comedy,"Salman Khan, Ranveer Singh",Farhan Akhtar,Hindi,66.41,5,7155
+176,Lagaan 176,Historical,"Katrina Kaif, Alia Bhatt",Zoya Akhtar,Hindi,75.01,8.8,5902
+177,Dangal 177,Sports,"Aamir Khan, Katrina Kaif",Rajkumar Hirani,Hindi,72.99,5.4,5229
+178,Swades 178,Sports,"Priyanka Chopra, Katrina Kaif",Ashutosh Gowariker,Hindi,64.48,6.8,5421
+179,Lagaan 179,Adventure,"Kareena Kapoor, Shah Rukh Khan",Ashutosh Gowariker,Hindi,92.22,6.1,9748
+180,Chak De! India 180,Musical,"Shah Rukh Khan, Katrina Kaif",Farhan Akhtar,Hindi,87.29,6,2854
+181,Dangal 181,Musical,"Shah Rukh Khan, Alia Bhatt",Anurag Kashyap,Hindi,59.7,8.5,5852
+182,Queen 182,Historical,"Ranbir Kapoor, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,62.8,5.8,2604
+183,Barfi! 183,Drama,"Salman Khan, Deepika Padukone",Kabir Khan,Hindi,87.72,8.4,7454
+184,Gully Boy 184,Biography,"Kareena Kapoor, Salman Khan",Kabir Khan,Hindi,53.41,7,5061
+185,Barfi! 185,Romance,"Priyanka Chopra, Aamir Khan",Sanjay Leela Bhansali,Hindi,75.37,6.4,7504
+186,Sholay 186,Action,"Kareena Kapoor, Ranveer Singh",Karan Johar,Hindi,82.23,9.4,1579
+187,Swades 187,Musical,"Katrina Kaif, Deepika Padukone",Imtiaz Ali,Hindi,77.72,8.6,772
+188,Dilwale Dulhania Le Jayenge 188,Comedy,"Kareena Kapoor, Deepika Padukone",Anurag Kashyap,Hindi,57.54,5.3,1795
+189,Barfi! 189,Biography,"Shah Rukh Khan, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,51.96,8.2,7299
+190,Bajrangi Bhaijaan 190,Musical,"Priyanka Chopra, Salman Khan",Sanjay Leela Bhansali,Hindi,68.64,6.3,6797
+191,Barfi! 191,Biography,"Priyanka Chopra, Aamir Khan",Sanjay Leela Bhansali,Hindi,53.3,5.4,6433
+192,Andaz Apna Apna 192,Romance,"Priyanka Chopra, Salman Khan",Sanjay Leela Bhansali,Hindi,54.08,8,5831
+193,Andaz Apna Apna 193,Sports,"Salman Khan, Shah Rukh Khan",Farhan Akhtar,Hindi,77.95,7.9,5481
+194,Taare Zameen Par 194,Historical,"Alia Bhatt, Shah Rukh Khan",Ashutosh Gowariker,Hindi,75.42,5.1,5160
+195,Lagaan 195,Comedy,"Kareena Kapoor, Deepika Padukone",Zoya Akhtar,Hindi,61.33,5.6,1364
+196,Andaz Apna Apna 196,Drama,"Alia Bhatt, Priyanka Chopra",Anurag Kashyap,Hindi,51.89,6.5,2247
+197,Swades 197,Sports,"Salman Khan, Priyanka Chopra",Rakesh Omprakash Mehra,Hindi,91.57,8.5,2812
+198,Queen 198,Adventure,"Aamir Khan, Katrina Kaif",Sanjay Leela Bhansali,Hindi,83.82,6.1,7377
+199,Swades 199,Romance,"Deepika Padukone, Ranbir Kapoor",Anurag Kashyap,Hindi,61.96,9.3,7784
+200,Zindagi Na Milegi Dobara 200,Comedy,"Kareena Kapoor, Deepika Padukone",Kabir Khan,Hindi,88.47,8.5,8339
+201,Bajrangi Bhaijaan 201,Sports,"Salman Khan, Ranbir Kapoor",Imtiaz Ali,Hindi,56.92,6.1,7973
+202,Taare Zameen Par 202,Biography,"Alia Bhatt, Shah Rukh Khan",Anurag Kashyap,Hindi,92.56,6.3,2726
+203,Andaz Apna Apna 203,Adventure,"Alia Bhatt, Salman Khan",Ashutosh Gowariker,Hindi,54.59,9.1,7491
+204,Zindagi Na Milegi Dobara 204,Biography,"Aamir Khan, Katrina Kaif",Rajkumar Hirani,Hindi,69.82,6.7,6426
+205,Dangal 205,Biography,"Ranbir Kapoor, Aamir Khan",Sanjay Leela Bhansali,Hindi,96.54,8.8,5593
+206,Barfi! 206,Historical,"Salman Khan, Aamir Khan",Farhan Akhtar,Hindi,95.87,7.1,2373
+207,Barfi! 207,Adventure,"Deepika Padukone, Aamir Khan",Karan Johar,Hindi,50.95,6,2549
+208,Bajrangi Bhaijaan 208,Musical,"Katrina Kaif, Shah Rukh Khan",Farhan Akhtar,Hindi,61.88,5.5,4006
+209,Chak De! India 209,Adventure,"Shah Rukh Khan, Priyanka Chopra",Kabir Khan,Hindi,79.84,5.1,8543
+210,Swades 210,Comedy,"Salman Khan, Ranveer Singh",Ashutosh Gowariker,Hindi,50.08,6.6,9449
+211,Chak De! India 211,Historical,"Shah Rukh Khan, Alia Bhatt",Sanjay Leela Bhansali,Hindi,53.38,7.4,8412
+212,Barfi! 212,Musical,"Alia Bhatt, Aamir Khan",Ashutosh Gowariker,Hindi,93.67,5.2,6438
+213,PK 213,Romance,"Aamir Khan, Kareena Kapoor",Karan Johar,Hindi,67.24,8.3,1798
+214,Barfi! 214,Biography,"Salman Khan, Aamir Khan",Sanjay Leela Bhansali,Hindi,77.3,8.7,2968
+215,Taare Zameen Par 215,Adventure,"Deepika Padukone, Salman Khan",Rakesh Omprakash Mehra,Hindi,53.16,8.5,7598
+216,Sholay 216,Romance,"Ranbir Kapoor, Aamir Khan",Zoya Akhtar,Hindi,94.29,6.4,5180
+217,Bajrangi Bhaijaan 217,Sports,"Alia Bhatt, Deepika Padukone",Farhan Akhtar,Hindi,51.83,7.9,4787
+218,PK 218,Action,"Kareena Kapoor, Ranveer Singh",Karan Johar,Hindi,89.97,7,6653
+219,Queen 219,Adventure,"Katrina Kaif, Kareena Kapoor",Rakesh Omprakash Mehra,Hindi,74.81,7.2,8607
+220,Andaz Apna Apna 220,Drama,"Katrina Kaif, Shah Rukh Khan",Ashutosh Gowariker,Hindi,80.12,8.7,9037
+221,Andaz Apna Apna 221,Biography,"Shah Rukh Khan, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,83.05,6.4,9973
+222,Queen 222,Sports,"Salman Khan, Deepika Padukone",Sanjay Leela Bhansali,Hindi,72.36,8.3,5876
+223,Swades 223,Sports,"Ranveer Singh, Aamir Khan",Karan Johar,Hindi,83.56,6.8,8506
+224,Barfi! 224,Historical,"Aamir Khan, Salman Khan",Imtiaz Ali,Hindi,83.9,7,2168
+225,Dangal 225,Comedy,"Kareena Kapoor, Priyanka Chopra",Ashutosh Gowariker,Hindi,97.47,5.1,2613
+226,Gully Boy 226,Adventure,"Kareena Kapoor, Priyanka Chopra",Kabir Khan,Hindi,88.15,7.6,8774
+227,PK 227,Sports,"Kareena Kapoor, Ranveer Singh",Zoya Akhtar,Hindi,98.03,5.1,3148
+228,Dilwale Dulhania Le Jayenge 228,Musical,"Katrina Kaif, Alia Bhatt",Karan Johar,Hindi,63.09,6.2,7411
+229,3 Idiots 229,Romance,"Deepika Padukone, Ranbir Kapoor",Karan Johar,Hindi,56.79,5.3,2928
+230,Zindagi Na Milegi Dobara 230,Adventure,"Shah Rukh Khan, Kareena Kapoor",Sanjay Leela Bhansali,Hindi,85.48,7.5,4857
+231,Zindagi Na Milegi Dobara 231,Romance,"Salman Khan, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,75.44,5.5,3392
+232,Barfi! 232,Historical,"Ranbir Kapoor, Deepika Padukone",Rajkumar Hirani,Hindi,68.04,7.6,7757
+233,Barfi! 233,Musical,"Salman Khan, Shah Rukh Khan",Karan Johar,Hindi,65.46,9.5,7942
+234,Bajrangi Bhaijaan 234,Sports,"Katrina Kaif, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,98.62,7.9,7472
+235,Dilwale Dulhania Le Jayenge 235,Musical,"Kareena Kapoor, Salman Khan",Anurag Kashyap,Hindi,81.99,5.8,2214
+236,Chak De! India 236,Musical,"Aamir Khan, Shah Rukh Khan",Anurag Kashyap,Hindi,57.65,5.7,5386
+237,Zindagi Na Milegi Dobara 237,Comedy,"Kareena Kapoor, Alia Bhatt",Farhan Akhtar,Hindi,92.3,6.1,9124
+238,Andaz Apna Apna 238,Historical,"Ranveer Singh, Alia Bhatt",Karan Johar,Hindi,75.13,5.8,9613
+239,Lagaan 239,Historical,"Priyanka Chopra, Kareena Kapoor",Imtiaz Ali,Hindi,52.06,8.9,1430
+240,Sholay 240,Romance,"Ranbir Kapoor, Katrina Kaif",Imtiaz Ali,Hindi,81.95,7.2,9038
+241,Andaz Apna Apna 241,Romance,"Deepika Padukone, Ranbir Kapoor",Ashutosh Gowariker,Hindi,64.87,5.3,1081
+242,Lagaan 242,Adventure,"Katrina Kaif, Deepika Padukone",Kabir Khan,Hindi,60.2,7.7,5221
+243,Taare Zameen Par 243,Biography,"Kareena Kapoor, Katrina Kaif",Rakesh Omprakash Mehra,Hindi,88.03,7.3,1839
+244,PK 244,Comedy,"Deepika Padukone, Shah Rukh Khan",Farhan Akhtar,Hindi,72.48,5.6,929
+245,Andaz Apna Apna 245,Sports,"Priyanka Chopra, Katrina Kaif",Zoya Akhtar,Hindi,98.13,9.1,5464
+246,Zindagi Na Milegi Dobara 246,Biography,"Ranbir Kapoor, Salman Khan",Kabir Khan,Hindi,99.8,7.1,5155
+247,Dilwale Dulhania Le Jayenge 247,Action,"Shah Rukh Khan, Katrina Kaif",Anurag Kashyap,Hindi,72.86,6.1,9657
+248,PK 248,Action,"Aamir Khan, Ranveer Singh",Kabir Khan,Hindi,79.88,8.8,7810
+249,Andaz Apna Apna 249,Musical,"Aamir Khan, Shah Rukh Khan",Ashutosh Gowariker,Hindi,56.7,6.2,6092
+250,Barfi! 250,Sports,"Kareena Kapoor, Aamir Khan",Ashutosh Gowariker,Hindi,52.56,7.5,6039
+251,Bajrangi Bhaijaan 251,Romance,"Shah Rukh Khan, Katrina Kaif",Anurag Kashyap,Hindi,72.52,7.5,2046
+252,Lagaan 252,Drama,"Katrina Kaif, Kareena Kapoor",Sanjay Leela Bhansali,Hindi,77.89,6.6,2463
+253,3 Idiots 253,Musical,"Katrina Kaif, Alia Bhatt",Rajkumar Hirani,Hindi,52.27,5.6,5556
+254,Barfi! 254,Adventure,"Alia Bhatt, Deepika Padukone",Rakesh Omprakash Mehra,Hindi,80.31,7.3,5473
+255,Zindagi Na Milegi Dobara 255,Biography,"Salman Khan, Katrina Kaif",Imtiaz Ali,Hindi,86.97,6.3,5611
+256,Bajrangi Bhaijaan 256,Musical,"Alia Bhatt, Deepika Padukone",Imtiaz Ali,Hindi,64.99,8.7,6135
+257,PK 257,Drama,"Katrina Kaif, Ranveer Singh",Rajkumar Hirani,Hindi,79.85,6.2,9577
+258,Swades 258,Comedy,"Aamir Khan, Deepika Padukone",Rakesh Omprakash Mehra,Hindi,76.21,8.2,6329
+259,Lagaan 259,Comedy,"Aamir Khan, Shah Rukh Khan",Zoya Akhtar,Hindi,50.95,6.4,2581
+260,Chak De! India 260,Comedy,"Katrina Kaif, Alia Bhatt",Imtiaz Ali,Hindi,96.03,8.9,1120
+261,Queen 261,Historical,"Alia Bhatt, Ranbir Kapoor",Anurag Kashyap,Hindi,66.25,8,8709
+262,Chak De! India 262,Biography,"Salman Khan, Deepika Padukone",Anurag Kashyap,Hindi,67.12,6.6,4431
+263,Swades 263,Adventure,"Ranbir Kapoor, Priyanka Chopra",Farhan Akhtar,Hindi,77.9,6,4976
+264,Barfi! 264,Romance,"Ranbir Kapoor, Deepika Padukone",Sanjay Leela Bhansali,Hindi,73.99,7.5,4580
+265,Andaz Apna Apna 265,Drama,"Priyanka Chopra, Alia Bhatt",Ashutosh Gowariker,Hindi,94.79,6.8,5754
+266,Barfi! 266,Historical,"Ranveer Singh, Aamir Khan",Farhan Akhtar,Hindi,97.77,5.4,7347
+267,Gully Boy 267,Romance,"Deepika Padukone, Ranbir Kapoor",Zoya Akhtar,Hindi,91.4,6.2,9308
+268,Queen 268,Romance,"Salman Khan, Shah Rukh Khan",Imtiaz Ali,Hindi,87.04,6.1,931
+269,Gully Boy 269,Musical,"Ranbir Kapoor, Priyanka Chopra",Rajkumar Hirani,Hindi,55.01,6.5,7839
+270,Dangal 270,Historical,"Aamir Khan, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,70.35,9.2,7893
+271,Dilwale Dulhania Le Jayenge 271,Comedy,"Ranveer Singh, Kareena Kapoor",Farhan Akhtar,Hindi,82.29,9.1,1565
+272,Gully Boy 272,Comedy,"Alia Bhatt, Aamir Khan",Rakesh Omprakash Mehra,Hindi,70.89,8.8,695
+273,Taare Zameen Par 273,Sports,"Deepika Padukone, Salman Khan",Farhan Akhtar,Hindi,93.84,5,9405
+274,Swades 274,Drama,"Kareena Kapoor, Ranveer Singh",Kabir Khan,Hindi,99.45,7.4,8192
+275,Zindagi Na Milegi Dobara 275,Historical,"Alia Bhatt, Deepika Padukone",Farhan Akhtar,Hindi,59.64,5.5,2762
+276,Queen 276,Adventure,"Ranveer Singh, Salman Khan",Rajkumar Hirani,Hindi,86.83,8.6,9402
+277,Gully Boy 277,Comedy,"Salman Khan, Katrina Kaif",Ashutosh Gowariker,Hindi,75.76,5.4,1662
+278,Lagaan 278,Historical,"Deepika Padukone, Kareena Kapoor",Zoya Akhtar,Hindi,50.34,6.7,7419
+279,Barfi! 279,Romance,"Kareena Kapoor, Ranveer Singh",Imtiaz Ali,Hindi,86.14,5.1,5990
+280,Queen 280,Comedy,"Aamir Khan, Shah Rukh Khan",Kabir Khan,Hindi,65.34,6.8,8333
+281,Zindagi Na Milegi Dobara 281,Romance,"Shah Rukh Khan, Ranveer Singh",Sanjay Leela Bhansali,Hindi,80.73,6,2288
+282,Dilwale Dulhania Le Jayenge 282,Historical,"Deepika Padukone, Kareena Kapoor",Ashutosh Gowariker,Hindi,85.1,9.1,8906
+283,Barfi! 283,Comedy,"Ranbir Kapoor, Shah Rukh Khan",Anurag Kashyap,Hindi,72.34,8.2,1379
+284,Zindagi Na Milegi Dobara 284,Drama,"Aamir Khan, Alia Bhatt",Anurag Kashyap,Hindi,60.11,7.4,2795
+285,PK 285,Musical,"Deepika Padukone, Shah Rukh Khan",Zoya Akhtar,Hindi,85.85,7.2,8461
+286,Dilwale Dulhania Le Jayenge 286,Action,"Deepika Padukone, Salman Khan",Anurag Kashyap,Hindi,70.77,7.5,9255
+287,Dilwale Dulhania Le Jayenge 287,Romance,"Aamir Khan, Katrina Kaif",Farhan Akhtar,Hindi,90.82,8.4,9575
+288,Dangal 288,Action,"Katrina Kaif, Kareena Kapoor",Karan Johar,Hindi,77.06,5.3,1230
+289,Zindagi Na Milegi Dobara 289,Adventure,"Aamir Khan, Ranveer Singh",Ashutosh Gowariker,Hindi,59,5.6,6987
+290,PK 290,Sports,"Deepika Padukone, Katrina Kaif",Ashutosh Gowariker,Hindi,54.01,9.3,8935
+291,Lagaan 291,Biography,"Shah Rukh Khan, Salman Khan",Anurag Kashyap,Hindi,69.65,5.6,3748
+292,Taare Zameen Par 292,Action,"Aamir Khan, Ranveer Singh",Kabir Khan,Hindi,83.67,7.5,8815
+293,Chak De! India 293,Comedy,"Ranbir Kapoor, Deepika Padukone",Sanjay Leela Bhansali,Hindi,57.76,5.8,1948
+294,Sholay 294,Sports,"Priyanka Chopra, Aamir Khan",Zoya Akhtar,Hindi,60.3,5.5,650
+295,Dilwale Dulhania Le Jayenge 295,Action,"Ranbir Kapoor, Aamir Khan",Ashutosh Gowariker,Hindi,71.95,7.4,1024
+296,Lagaan 296,Musical,"Ranveer Singh, Ranbir Kapoor",Imtiaz Ali,Hindi,65.95,7.7,5353
+297,3 Idiots 297,Romance,"Salman Khan, Alia Bhatt",Zoya Akhtar,Hindi,70.68,6.2,9221
+298,Swades 298,Historical,"Katrina Kaif, Alia Bhatt",Kabir Khan,Hindi,52.34,6.5,6344
+299,Barfi! 299,Musical,"Kareena Kapoor, Katrina Kaif",Ashutosh Gowariker,Hindi,57.46,6.7,8913
+300,Dilwale Dulhania Le Jayenge 300,Comedy,"Ranbir Kapoor, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,90.29,9.1,9314
+301,Chak De! India 301,Sports,"Alia Bhatt, Priyanka Chopra",Rakesh Omprakash Mehra,Hindi,69.42,6.1,5511
+302,Gully Boy 302,Drama,"Deepika Padukone, Kareena Kapoor",Karan Johar,Hindi,76.78,8.7,944
+303,Andaz Apna Apna 303,Sports,"Priyanka Chopra, Aamir Khan",Karan Johar,Hindi,59.41,8.4,9256
+304,3 Idiots 304,Adventure,"Ranbir Kapoor, Kareena Kapoor",Farhan Akhtar,Hindi,97.85,5.1,3213
+305,Queen 305,Drama,"Deepika Padukone, Ranbir Kapoor",Imtiaz Ali,Hindi,85.19,6.8,4021
+306,Bajrangi Bhaijaan 306,Biography,"Ranveer Singh, Katrina Kaif",Kabir Khan,Hindi,76.68,6.6,4385
+307,PK 307,Musical,"Deepika Padukone, Priyanka Chopra",Karan Johar,Hindi,90.14,8.3,5346
+308,Zindagi Na Milegi Dobara 308,Comedy,"Kareena Kapoor, Priyanka Chopra",Ashutosh Gowariker,Hindi,52.29,8.9,2490
+309,Sholay 309,Romance,"Alia Bhatt, Katrina Kaif",Farhan Akhtar,Hindi,57.62,6.5,6323
+310,Swades 310,Comedy,"Deepika Padukone, Alia Bhatt",Sanjay Leela Bhansali,Hindi,62.87,8.7,8137
+311,Dilwale Dulhania Le Jayenge 311,Historical,"Kareena Kapoor, Salman Khan",Rakesh Omprakash Mehra,Hindi,86.02,7.2,8982
+312,Gully Boy 312,Action,"Alia Bhatt, Aamir Khan",Karan Johar,Hindi,97.26,8,204
+313,Chak De! India 313,Historical,"Ranbir Kapoor, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,50.46,7.3,6214
+314,Sholay 314,Adventure,"Deepika Padukone, Aamir Khan",Rajkumar Hirani,Hindi,76.61,6.9,374
+315,Bajrangi Bhaijaan 315,Romance,"Alia Bhatt, Ranveer Singh",Rajkumar Hirani,Hindi,75.11,8.1,7154
+316,Barfi! 316,Historical,"Shah Rukh Khan, Priyanka Chopra",Anurag Kashyap,Hindi,57.44,5.9,8725
+317,Andaz Apna Apna 317,Biography,"Ranveer Singh, Katrina Kaif",Karan Johar,Hindi,68.65,6.8,9356
+318,3 Idiots 318,Comedy,"Ranveer Singh, Shah Rukh Khan",Rajkumar Hirani,Hindi,54.68,6.7,9155
+319,Dilwale Dulhania Le Jayenge 319,Action,"Aamir Khan, Salman Khan",Karan Johar,Hindi,74.99,7,5527
+320,Swades 320,Drama,"Alia Bhatt, Aamir Khan",Zoya Akhtar,Hindi,60.57,8.9,9386
+321,Dilwale Dulhania Le Jayenge 321,Romance,"Aamir Khan, Shah Rukh Khan",Farhan Akhtar,Hindi,94.97,7.5,639
+322,Lagaan 322,Biography,"Aamir Khan, Ranbir Kapoor",Imtiaz Ali,Hindi,57.21,8.7,6625
+323,Zindagi Na Milegi Dobara 323,Drama,"Ranveer Singh, Salman Khan",Imtiaz Ali,Hindi,62.02,8.8,6475
+324,Gully Boy 324,Musical,"Kareena Kapoor, Katrina Kaif",Rakesh Omprakash Mehra,Hindi,89.52,8.1,1384
+325,Bajrangi Bhaijaan 325,Biography,"Aamir Khan, Shah Rukh Khan",Ashutosh Gowariker,Hindi,61.61,5.3,9858
+326,Chak De! India 326,Biography,"Aamir Khan, Ranveer Singh",Kabir Khan,Hindi,74.53,6.6,6250
+327,Chak De! India 327,Historical,"Priyanka Chopra, Katrina Kaif",Karan Johar,Hindi,88.61,6.3,4137
+328,Queen 328,Drama,"Shah Rukh Khan, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,69,8.5,2627
+329,Queen 329,Sports,"Kareena Kapoor, Priyanka Chopra",Karan Johar,Hindi,54.58,9.2,7386
+330,PK 330,Romance,"Shah Rukh Khan, Salman Khan",Karan Johar,Hindi,59.37,7,9188
+331,Bajrangi Bhaijaan 331,Sports,"Shah Rukh Khan, Aamir Khan",Karan Johar,Hindi,67.7,5.4,9898
+332,Barfi! 332,Biography,"Katrina Kaif, Aamir Khan",Farhan Akhtar,Hindi,70.69,8.5,9267
+333,Zindagi Na Milegi Dobara 333,Comedy,"Priyanka Chopra, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,84.27,5.8,4505
+334,Andaz Apna Apna 334,Romance,"Deepika Padukone, Salman Khan",Karan Johar,Hindi,58.36,6.2,5011
+335,Dilwale Dulhania Le Jayenge 335,Drama,"Kareena Kapoor, Ranveer Singh",Zoya Akhtar,Hindi,86.04,7.2,3303
+336,Dilwale Dulhania Le Jayenge 336,Drama,"Salman Khan, Ranveer Singh",Rajkumar Hirani,Hindi,97.44,6.5,6324
+337,Barfi! 337,Biography,"Deepika Padukone, Kareena Kapoor",Ashutosh Gowariker,Hindi,90.77,8.9,9838
+338,Lagaan 338,Romance,"Kareena Kapoor, Ranbir Kapoor",Kabir Khan,Hindi,65.71,9.3,5328
+339,Andaz Apna Apna 339,Adventure,"Priyanka Chopra, Ranbir Kapoor",Sanjay Leela Bhansali,Hindi,68.8,8.7,6537
+340,PK 340,Drama,"Priyanka Chopra, Ranbir Kapoor",Imtiaz Ali,Hindi,99.86,5.8,9112
+341,Sholay 341,Adventure,"Ranbir Kapoor, Deepika Padukone",Farhan Akhtar,Hindi,91.56,5.3,6803
+342,Gully Boy 342,Adventure,"Salman Khan, Ranveer Singh",Zoya Akhtar,Hindi,62.63,5.7,7032
+343,Barfi! 343,Sports,"Shah Rukh Khan, Deepika Padukone",Imtiaz Ali,Hindi,73.96,6.8,8400
+344,Zindagi Na Milegi Dobara 344,Sports,"Alia Bhatt, Aamir Khan",Sanjay Leela Bhansali,Hindi,85.08,8.7,9829
+345,Gully Boy 345,Drama,"Shah Rukh Khan, Ranbir Kapoor",Sanjay Leela Bhansali,Hindi,58.32,7.8,9327
+346,Gully Boy 346,Sports,"Kareena Kapoor, Katrina Kaif",Karan Johar,Hindi,50.53,6.2,8466
+347,Queen 347,Musical,"Alia Bhatt, Ranbir Kapoor",Kabir Khan,Hindi,68.71,7.1,9743
+348,Queen 348,Musical,"Salman Khan, Kareena Kapoor",Rajkumar Hirani,Hindi,74.14,6.3,1506
+349,Dangal 349,Historical,"Kareena Kapoor, Ranveer Singh",Sanjay Leela Bhansali,Hindi,72.77,5.9,8012
+350,PK 350,Adventure,"Shah Rukh Khan, Deepika Padukone",Kabir Khan,Hindi,65.95,6.4,1985
+351,Sholay 351,Biography,"Shah Rukh Khan, Salman Khan",Zoya Akhtar,Hindi,75.8,7.5,5522
+352,Bajrangi Bhaijaan 352,Sports,"Deepika Padukone, Ranbir Kapoor",Ashutosh Gowariker,Hindi,81.49,5.8,7180
+353,Chak De! India 353,Action,"Priyanka Chopra, Ranbir Kapoor",Kabir Khan,Hindi,79.61,6.7,3619
+354,3 Idiots 354,Romance,"Shah Rukh Khan, Priyanka Chopra",Anurag Kashyap,Hindi,59.35,6.5,7596
+355,Dangal 355,Romance,"Deepika Padukone, Alia Bhatt",Sanjay Leela Bhansali,Hindi,79.85,7.8,9717
+356,Dangal 356,Biography,"Kareena Kapoor, Deepika Padukone",Imtiaz Ali,Hindi,58.63,8,4973
+357,Zindagi Na Milegi Dobara 357,Drama,"Salman Khan, Kareena Kapoor",Karan Johar,Hindi,61.93,5.5,6216
+358,Queen 358,Historical,"Alia Bhatt, Katrina Kaif",Ashutosh Gowariker,Hindi,79.82,7.6,7031
+359,Lagaan 359,Adventure,"Alia Bhatt, Salman Khan",Anurag Kashyap,Hindi,58.34,6.3,3165
+360,PK 360,Adventure,"Priyanka Chopra, Aamir Khan",Sanjay Leela Bhansali,Hindi,97.59,7.2,3296
+361,Taare Zameen Par 361,Sports,"Alia Bhatt, Priyanka Chopra",Kabir Khan,Hindi,70.46,7.2,7372
+362,Dilwale Dulhania Le Jayenge 362,Historical,"Shah Rukh Khan, Aamir Khan",Zoya Akhtar,Hindi,64.6,6.2,8908
+363,Andaz Apna Apna 363,Historical,"Deepika Padukone, Priyanka Chopra",Anurag Kashyap,Hindi,75.54,7.6,4489
+364,Barfi! 364,Musical,"Kareena Kapoor, Alia Bhatt",Rajkumar Hirani,Hindi,88,7,3680
+365,Chak De! India 365,Drama,"Ranbir Kapoor, Ranveer Singh",Rajkumar Hirani,Hindi,72.49,6.6,1525
+366,Dilwale Dulhania Le Jayenge 366,Drama,"Ranbir Kapoor, Priyanka Chopra",Imtiaz Ali,Hindi,84.46,8.9,7115
+367,Lagaan 367,Historical,"Ranbir Kapoor, Priyanka Chopra",Rajkumar Hirani,Hindi,78.5,7.4,9878
+368,Bajrangi Bhaijaan 368,Historical,"Kareena Kapoor, Ranveer Singh",Farhan Akhtar,Hindi,78.64,9.3,8528
+369,Zindagi Na Milegi Dobara 369,Drama,"Salman Khan, Katrina Kaif",Rajkumar Hirani,Hindi,99.62,8.9,2178
+370,Queen 370,Historical,"Ranbir Kapoor, Salman Khan",Sanjay Leela Bhansali,Hindi,91.42,8.4,6534
+371,Dilwale Dulhania Le Jayenge 371,Historical,"Priyanka Chopra, Ranveer Singh",Ashutosh Gowariker,Hindi,68.76,5.3,1625
+372,Chak De! India 372,Musical,"Ranveer Singh, Kareena Kapoor",Kabir Khan,Hindi,97.51,6.5,140
+373,Taare Zameen Par 373,Drama,"Deepika Padukone, Kareena Kapoor",Karan Johar,Hindi,89.78,6.8,7139
+374,Taare Zameen Par 374,Comedy,"Deepika Padukone, Ranveer Singh",Sanjay Leela Bhansali,Hindi,91.42,6.5,9568
+375,Lagaan 375,Adventure,"Kareena Kapoor, Aamir Khan",Rajkumar Hirani,Hindi,54.98,8.5,7629
+376,Sholay 376,Drama,"Salman Khan, Deepika Padukone",Kabir Khan,Hindi,50.03,9.3,3414
+377,Queen 377,Historical,"Ranveer Singh, Salman Khan",Farhan Akhtar,Hindi,54.67,6.6,1450
+378,PK 378,Historical,"Aamir Khan, Katrina Kaif",Farhan Akhtar,Hindi,86.3,8.4,7132
+379,Gully Boy 379,Drama,"Shah Rukh Khan, Aamir Khan",Zoya Akhtar,Hindi,73.84,5.6,3805
+380,Bajrangi Bhaijaan 380,Adventure,"Aamir Khan, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,90.86,9.4,7019
+381,Queen 381,Historical,"Deepika Padukone, Shah Rukh Khan",Zoya Akhtar,Hindi,69.15,8.3,1778
+382,Dangal 382,Biography,"Kareena Kapoor, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,69.14,8.7,2281
+383,Gully Boy 383,Historical,"Shah Rukh Khan, Alia Bhatt",Imtiaz Ali,Hindi,50.42,7.9,7310
+384,PK 384,Comedy,"Salman Khan, Katrina Kaif",Imtiaz Ali,Hindi,84.33,8.9,1520
+385,Zindagi Na Milegi Dobara 385,Drama,"Salman Khan, Shah Rukh Khan",Imtiaz Ali,Hindi,86.5,6.6,7135
+386,PK 386,Historical,"Ranbir Kapoor, Ranveer Singh",Karan Johar,Hindi,62.41,7.7,4768
+387,Barfi! 387,Action,"Ranveer Singh, Ranbir Kapoor",Anurag Kashyap,Hindi,80.35,5.8,6518
+388,Andaz Apna Apna 388,Action,"Ranbir Kapoor, Deepika Padukone",Ashutosh Gowariker,Hindi,55.64,7.2,9830
+389,Dangal 389,Musical,"Aamir Khan, Kareena Kapoor",Sanjay Leela Bhansali,Hindi,56.6,8.9,9412
+390,Chak De! India 390,Biography,"Alia Bhatt, Salman Khan",Kabir Khan,Hindi,97.72,8.5,373
+391,Swades 391,Drama,"Aamir Khan, Ranveer Singh",Zoya Akhtar,Hindi,51.99,5.3,6620
+392,Bajrangi Bhaijaan 392,Romance,"Alia Bhatt, Katrina Kaif",Ashutosh Gowariker,Hindi,85.09,5.4,8891
+393,Bajrangi Bhaijaan 393,Historical,"Ranveer Singh, Shah Rukh Khan",Farhan Akhtar,Hindi,53.95,9.1,2645
+394,Bajrangi Bhaijaan 394,Biography,"Katrina Kaif, Shah Rukh Khan",Farhan Akhtar,Hindi,84.93,8.3,4009
+395,Sholay 395,Comedy,"Shah Rukh Khan, Katrina Kaif",Karan Johar,Hindi,72.67,7.7,5167
+396,Gully Boy 396,Historical,"Shah Rukh Khan, Aamir Khan",Rakesh Omprakash Mehra,Hindi,85.07,5.7,5780
+397,Bajrangi Bhaijaan 397,Musical,"Ranveer Singh, Salman Khan",Sanjay Leela Bhansali,Hindi,56.35,8.5,4503
+398,Queen 398,Drama,"Aamir Khan, Kareena Kapoor",Ashutosh Gowariker,Hindi,63.6,5.3,9547
+399,Gully Boy 399,Drama,"Deepika Padukone, Priyanka Chopra",Anurag Kashyap,Hindi,68.01,7.2,9387
+400,Lagaan 400,Biography,"Salman Khan, Ranveer Singh",Karan Johar,Hindi,94.71,8,1989
+401,3 Idiots 401,Musical,"Aamir Khan, Priyanka Chopra",Rajkumar Hirani,Hindi,62.23,7.1,6374
+402,Zindagi Na Milegi Dobara 402,Historical,"Salman Khan, Aamir Khan",Anurag Kashyap,Hindi,90.16,8.2,6970
+403,3 Idiots 403,Biography,"Ranbir Kapoor, Katrina Kaif",Sanjay Leela Bhansali,Hindi,63.56,5.4,6208
+404,Dangal 404,Musical,"Aamir Khan, Salman Khan",Zoya Akhtar,Hindi,90.22,9.4,6668
+405,Dangal 405,Adventure,"Ranveer Singh, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,54.32,7.1,6144
+406,3 Idiots 406,Romance,"Priyanka Chopra, Ranveer Singh",Imtiaz Ali,Hindi,62.13,6.7,8183
+407,Barfi! 407,Comedy,"Alia Bhatt, Ranbir Kapoor",Rakesh Omprakash Mehra,Hindi,50.32,6.8,3917
+408,Bajrangi Bhaijaan 408,Biography,"Aamir Khan, Kareena Kapoor",Rajkumar Hirani,Hindi,87.95,6.7,5138
+409,Dangal 409,Comedy,"Alia Bhatt, Ranbir Kapoor",Ashutosh Gowariker,Hindi,74.6,5.3,2432
+410,Queen 410,Romance,"Shah Rukh Khan, Aamir Khan",Zoya Akhtar,Hindi,94.86,7.3,6202
+411,Dilwale Dulhania Le Jayenge 411,Drama,"Priyanka Chopra, Shah Rukh Khan",Anurag Kashyap,Hindi,56.68,8.7,1326
+412,Swades 412,Action,"Katrina Kaif, Salman Khan",Zoya Akhtar,Hindi,64.58,8.8,6538
+413,Queen 413,Biography,"Kareena Kapoor, Deepika Padukone",Farhan Akhtar,Hindi,61.68,9.2,2330
+414,Barfi! 414,Drama,"Salman Khan, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,72.48,6.4,2078
+415,Bajrangi Bhaijaan 415,Biography,"Ranbir Kapoor, Deepika Padukone",Farhan Akhtar,Hindi,73.17,8.8,1581
+416,Lagaan 416,Romance,"Priyanka Chopra, Aamir Khan",Zoya Akhtar,Hindi,91.8,6.5,1594
+417,Queen 417,Comedy,"Kareena Kapoor, Katrina Kaif",Anurag Kashyap,Hindi,52.45,6.3,2948
+418,Sholay 418,Sports,"Deepika Padukone, Alia Bhatt",Anurag Kashyap,Hindi,62.49,7.1,2390
+419,Dangal 419,Action,"Aamir Khan, Ranbir Kapoor",Rakesh Omprakash Mehra,Hindi,59.91,6.8,1476
+420,Swades 420,Romance,"Shah Rukh Khan, Aamir Khan",Karan Johar,Hindi,59.89,7.9,2210
+421,Dangal 421,Biography,"Shah Rukh Khan, Aamir Khan",Kabir Khan,Hindi,52.53,9.2,7196
+422,Taare Zameen Par 422,Sports,"Deepika Padukone, Aamir Khan",Ashutosh Gowariker,Hindi,84.16,5.8,3617
+423,Zindagi Na Milegi Dobara 423,Historical,"Ranveer Singh, Priyanka Chopra",Kabir Khan,Hindi,94.17,5.2,4126
+424,Gully Boy 424,Romance,"Deepika Padukone, Katrina Kaif",Anurag Kashyap,Hindi,73.95,5.4,6375
+425,Lagaan 425,Sports,"Ranbir Kapoor, Alia Bhatt",Zoya Akhtar,Hindi,81.54,8.6,419
+426,Chak De! India 426,Biography,"Deepika Padukone, Alia Bhatt",Kabir Khan,Hindi,67.2,7.5,5369
+427,Chak De! India 427,Romance,"Salman Khan, Aamir Khan",Sanjay Leela Bhansali,Hindi,79.86,5.1,4702
+428,Sholay 428,Adventure,"Alia Bhatt, Kareena Kapoor",Imtiaz Ali,Hindi,99.98,9.4,1740
+429,3 Idiots 429,Comedy,"Ranveer Singh, Alia Bhatt",Rajkumar Hirani,Hindi,88.2,9.3,9532
+430,Taare Zameen Par 430,Sports,"Kareena Kapoor, Salman Khan",Rakesh Omprakash Mehra,Hindi,61.83,6.4,5978
+431,Zindagi Na Milegi Dobara 431,Action,"Kareena Kapoor, Salman Khan",Imtiaz Ali,Hindi,97.42,8.8,8164
+432,Bajrangi Bhaijaan 432,Romance,"Salman Khan, Deepika Padukone",Rajkumar Hirani,Hindi,54.51,6,3684
+433,Sholay 433,Musical,"Deepika Padukone, Aamir Khan",Sanjay Leela Bhansali,Hindi,95.89,5.9,2237
+434,PK 434,Historical,"Kareena Kapoor, Aamir Khan",Rajkumar Hirani,Hindi,57.39,8.2,2420
+435,Barfi! 435,Drama,"Alia Bhatt, Kareena Kapoor",Karan Johar,Hindi,68.68,9.2,6581
+436,Swades 436,Drama,"Kareena Kapoor, Ranveer Singh",Sanjay Leela Bhansali,Hindi,56.82,5.7,7257
+437,Barfi! 437,Adventure,"Kareena Kapoor, Salman Khan",Anurag Kashyap,Hindi,84.68,9.2,5946
+438,3 Idiots 438,Historical,"Katrina Kaif, Ranveer Singh",Farhan Akhtar,Hindi,56.37,8.3,9485
+439,Chak De! India 439,Action,"Salman Khan, Kareena Kapoor",Imtiaz Ali,Hindi,61.04,7.5,8229
+440,Lagaan 440,Biography,"Shah Rukh Khan, Ranbir Kapoor",Sanjay Leela Bhansali,Hindi,99.12,5.8,1553
+441,Taare Zameen Par 441,Biography,"Deepika Padukone, Aamir Khan",Farhan Akhtar,Hindi,60.48,8.1,5842
+442,Andaz Apna Apna 442,Drama,"Aamir Khan, Priyanka Chopra",Ashutosh Gowariker,Hindi,71.91,6.9,2825
+443,Zindagi Na Milegi Dobara 443,Sports,"Deepika Padukone, Katrina Kaif",Sanjay Leela Bhansali,Hindi,77.3,5.5,7955
+444,Barfi! 444,Comedy,"Salman Khan, Deepika Padukone",Karan Johar,Hindi,89.96,5.2,428
+445,PK 445,Romance,"Shah Rukh Khan, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,58.51,6.7,1328
+446,Bajrangi Bhaijaan 446,Drama,"Kareena Kapoor, Deepika Padukone",Rajkumar Hirani,Hindi,71.57,7.9,7213
+447,Lagaan 447,Action,"Shah Rukh Khan, Kareena Kapoor",Zoya Akhtar,Hindi,98.72,6.8,9178
+448,Queen 448,Musical,"Ranveer Singh, Priyanka Chopra",Farhan Akhtar,Hindi,61.88,5.2,9467
+449,Bajrangi Bhaijaan 449,Adventure,"Salman Khan, Aamir Khan",Sanjay Leela Bhansali,Hindi,50.19,5.4,9933
+450,Dilwale Dulhania Le Jayenge 450,Comedy,"Shah Rukh Khan, Aamir Khan",Zoya Akhtar,Hindi,58.54,6.3,1442
+451,Dilwale Dulhania Le Jayenge 451,Drama,"Ranveer Singh, Katrina Kaif",Kabir Khan,Hindi,74.45,8,1593
+452,Gully Boy 452,Musical,"Katrina Kaif, Salman Khan",Sanjay Leela Bhansali,Hindi,94.27,6.7,7403
+453,Sholay 453,Romance,"Deepika Padukone, Priyanka Chopra",Farhan Akhtar,Hindi,61.31,6.2,1109
+454,Lagaan 454,Drama,"Shah Rukh Khan, Kareena Kapoor",Anurag Kashyap,Hindi,70.7,8.4,3827
+455,Bajrangi Bhaijaan 455,Action,"Katrina Kaif, Alia Bhatt",Ashutosh Gowariker,Hindi,98.28,8.1,7879
+456,Swades 456,Comedy,"Deepika Padukone, Ranveer Singh",Karan Johar,Hindi,69.74,8.8,668
+457,Bajrangi Bhaijaan 457,Musical,"Priyanka Chopra, Salman Khan",Karan Johar,Hindi,97.46,7,2838
+458,3 Idiots 458,Comedy,"Salman Khan, Aamir Khan",Ashutosh Gowariker,Hindi,53.92,8.1,3408
+459,Taare Zameen Par 459,Historical,"Priyanka Chopra, Ranveer Singh",Sanjay Leela Bhansali,Hindi,95.54,9.1,1197
+460,Dangal 460,Sports,"Alia Bhatt, Katrina Kaif",Anurag Kashyap,Hindi,66.31,6.2,7606
+461,Zindagi Na Milegi Dobara 461,Action,"Priyanka Chopra, Alia Bhatt",Ashutosh Gowariker,Hindi,55.63,5.7,9383
+462,Swades 462,Drama,"Shah Rukh Khan, Priyanka Chopra",Farhan Akhtar,Hindi,93.37,9,6832
+463,Andaz Apna Apna 463,Sports,"Deepika Padukone, Priyanka Chopra",Rajkumar Hirani,Hindi,58.61,6.8,6681
+464,Sholay 464,Sports,"Kareena Kapoor, Ranbir Kapoor",Rajkumar Hirani,Hindi,87.29,9.1,6202
+465,Sholay 465,Biography,"Ranveer Singh, Priyanka Chopra",Farhan Akhtar,Hindi,92.14,8.9,1709
+466,Taare Zameen Par 466,Comedy,"Salman Khan, Ranveer Singh",Kabir Khan,Hindi,88.7,6.4,6928
+467,Swades 467,Drama,"Ranbir Kapoor, Deepika Padukone",Zoya Akhtar,Hindi,95.67,6.8,8037
+468,Barfi! 468,Musical,"Kareena Kapoor, Aamir Khan",Anurag Kashyap,Hindi,89.57,5.3,8403
+469,Chak De! India 469,Historical,"Alia Bhatt, Aamir Khan",Rakesh Omprakash Mehra,Hindi,59.64,8.7,1044
+470,3 Idiots 470,Action,"Deepika Padukone, Aamir Khan",Sanjay Leela Bhansali,Hindi,85.23,6.2,7705
+471,Bajrangi Bhaijaan 471,Sports,"Shah Rukh Khan, Aamir Khan",Zoya Akhtar,Hindi,68.62,7.7,3009
+472,Taare Zameen Par 472,Adventure,"Priyanka Chopra, Alia Bhatt",Sanjay Leela Bhansali,Hindi,67.21,8.8,4337
+473,Queen 473,Drama,"Ranveer Singh, Aamir Khan",Ashutosh Gowariker,Hindi,52.48,8.8,3611
+474,Taare Zameen Par 474,Comedy,"Ranbir Kapoor, Priyanka Chopra",Farhan Akhtar,Hindi,82.58,7.3,245
+475,Dilwale Dulhania Le Jayenge 475,Historical,"Salman Khan, Aamir Khan",Zoya Akhtar,Hindi,62.62,8.6,5104
+476,Queen 476,Romance,"Katrina Kaif, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,72.95,6,5050
+477,Gully Boy 477,Musical,"Priyanka Chopra, Katrina Kaif",Imtiaz Ali,Hindi,55.12,7.3,6231
+478,Bajrangi Bhaijaan 478,Romance,"Ranveer Singh, Shah Rukh Khan",Kabir Khan,Hindi,53.19,9.4,5427
+479,Taare Zameen Par 479,Romance,"Ranveer Singh, Priyanka Chopra",Zoya Akhtar,Hindi,57.5,8.4,1030
+480,Barfi! 480,Sports,"Kareena Kapoor, Salman Khan",Rajkumar Hirani,Hindi,82.77,9.5,4350
+481,Zindagi Na Milegi Dobara 481,Sports,"Katrina Kaif, Priyanka Chopra",Rajkumar Hirani,Hindi,79.15,9.5,3211
+482,PK 482,Comedy,"Alia Bhatt, Deepika Padukone",Sanjay Leela Bhansali,Hindi,75.37,8.8,9246
+483,Lagaan 483,Romance,"Shah Rukh Khan, Deepika Padukone",Rakesh Omprakash Mehra,Hindi,87.05,8.3,9259
+484,Barfi! 484,Historical,"Kareena Kapoor, Shah Rukh Khan",Zoya Akhtar,Hindi,67.76,8.3,5131
+485,Chak De! India 485,Biography,"Kareena Kapoor, Ranveer Singh",Imtiaz Ali,Hindi,64.7,8.8,7809
+486,Sholay 486,Drama,"Deepika Padukone, Ranbir Kapoor",Anurag Kashyap,Hindi,55.99,8.1,8780
+487,Andaz Apna Apna 487,Sports,"Aamir Khan, Salman Khan",Rakesh Omprakash Mehra,Hindi,99.62,6.5,9429
+488,Zindagi Na Milegi Dobara 488,Adventure,"Salman Khan, Kareena Kapoor",Rakesh Omprakash Mehra,Hindi,88.95,7.2,2997
+489,PK 489,Action,"Aamir Khan, Deepika Padukone",Farhan Akhtar,Hindi,60.47,8.5,9541
+490,Barfi! 490,Historical,"Deepika Padukone, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,80.72,7.9,6709
+491,Chak De! India 491,Adventure,"Katrina Kaif, Aamir Khan",Rajkumar Hirani,Hindi,76.69,8.3,330
+492,Zindagi Na Milegi Dobara 492,Biography,"Alia Bhatt, Ranbir Kapoor",Rajkumar Hirani,Hindi,83.84,7.8,4176
+493,3 Idiots 493,Biography,"Ranveer Singh, Salman Khan",Karan Johar,Hindi,69.18,7.6,2836
+494,Dangal 494,Action,"Ranveer Singh, Priyanka Chopra",Kabir Khan,Hindi,86.39,7.7,5635
+495,Chak De! India 495,Historical,"Kareena Kapoor, Deepika Padukone",Sanjay Leela Bhansali,Hindi,87.51,5.7,6709
+496,Sholay 496,Comedy,"Ranbir Kapoor, Salman Khan",Zoya Akhtar,Hindi,86.7,7.7,2868
+497,Dangal 497,Biography,"Aamir Khan, Katrina Kaif",Farhan Akhtar,Hindi,88.56,7.8,9830
+498,Sholay 498,Drama,"Aamir Khan, Priyanka Chopra",Karan Johar,Hindi,70.84,6.7,9066
+499,Andaz Apna Apna 499,Adventure,"Salman Khan, Ranbir Kapoor",Rajkumar Hirani,Hindi,65.06,8,8624
+500,Andaz Apna Apna 500,Historical,"Katrina Kaif, Shah Rukh Khan",Anurag Kashyap,Hindi,85.94,5.5,1967
+501,Barfi! 501,Drama,"Deepika Padukone, Ranbir Kapoor",Imtiaz Ali,Hindi,59.99,6.2,8671
+502,3 Idiots 502,Biography,"Katrina Kaif, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,51.97,7.2,3502
+503,Queen 503,Adventure,"Kareena Kapoor, Ranbir Kapoor",Rajkumar Hirani,Hindi,50.64,5.4,1909
+504,Taare Zameen Par 504,Adventure,"Salman Khan, Shah Rukh Khan",Anurag Kashyap,Hindi,53.75,8.3,4292
+505,Gully Boy 505,Comedy,"Deepika Padukone, Ranveer Singh",Farhan Akhtar,Hindi,73.21,5.4,2962
+506,Taare Zameen Par 506,Action,"Ranveer Singh, Kareena Kapoor",Sanjay Leela Bhansali,Hindi,71.3,5.5,851
+507,Sholay 507,Historical,"Salman Khan, Kareena Kapoor",Sanjay Leela Bhansali,Hindi,94.73,9.3,4495
+508,Zindagi Na Milegi Dobara 508,Drama,"Kareena Kapoor, Priyanka Chopra",Rakesh Omprakash Mehra,Hindi,55.69,6.8,7579
+509,Andaz Apna Apna 509,Sports,"Deepika Padukone, Katrina Kaif",Rakesh Omprakash Mehra,Hindi,55.65,8.1,1060
+510,Taare Zameen Par 510,Historical,"Shah Rukh Khan, Katrina Kaif",Imtiaz Ali,Hindi,74.13,7.6,7278
+511,Lagaan 511,Sports,"Kareena Kapoor, Aamir Khan",Rakesh Omprakash Mehra,Hindi,74.15,7.2,6838
+512,Dilwale Dulhania Le Jayenge 512,Action,"Shah Rukh Khan, Ranveer Singh",Sanjay Leela Bhansali,Hindi,50.62,8.9,8698
+513,Barfi! 513,Comedy,"Kareena Kapoor, Alia Bhatt",Anurag Kashyap,Hindi,84.41,7.8,7191
+514,Gully Boy 514,Comedy,"Deepika Padukone, Kareena Kapoor",Ashutosh Gowariker,Hindi,57.43,8.7,994
+515,Sholay 515,Historical,"Alia Bhatt, Deepika Padukone",Kabir Khan,Hindi,93.47,5.3,8155
+516,PK 516,Comedy,"Kareena Kapoor, Ranveer Singh",Rajkumar Hirani,Hindi,75.35,7.5,6303
+517,Chak De! India 517,Comedy,"Shah Rukh Khan, Deepika Padukone",Kabir Khan,Hindi,90.06,7,8266
+518,Dilwale Dulhania Le Jayenge 518,Biography,"Shah Rukh Khan, Deepika Padukone",Rajkumar Hirani,Hindi,55.13,6.9,9228
+519,Bajrangi Bhaijaan 519,Action,"Shah Rukh Khan, Ranveer Singh",Anurag Kashyap,Hindi,78.12,7.9,7574
+520,PK 520,Biography,"Aamir Khan, Ranbir Kapoor",Kabir Khan,Hindi,66.6,8.5,9929
+521,Dilwale Dulhania Le Jayenge 521,Biography,"Deepika Padukone, Shah Rukh Khan",Karan Johar,Hindi,87.97,6,5692
+522,PK 522,Romance,"Alia Bhatt, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,85.1,5.2,2789
+523,Dilwale Dulhania Le Jayenge 523,Historical,"Katrina Kaif, Shah Rukh Khan",Farhan Akhtar,Hindi,80.54,5.8,6537
+524,3 Idiots 524,Adventure,"Ranbir Kapoor, Kareena Kapoor",Karan Johar,Hindi,87.86,5.2,9747
+525,Dangal 525,Adventure,"Deepika Padukone, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,98.19,5,895
+526,Bajrangi Bhaijaan 526,Sports,"Priyanka Chopra, Deepika Padukone",Anurag Kashyap,Hindi,89.05,9.1,9579
+527,Lagaan 527,Historical,"Shah Rukh Khan, Katrina Kaif",Imtiaz Ali,Hindi,80.31,6.4,6402
+528,Chak De! India 528,Comedy,"Ranveer Singh, Katrina Kaif",Sanjay Leela Bhansali,Hindi,98.52,7,2285
+529,Lagaan 529,Sports,"Priyanka Chopra, Alia Bhatt",Farhan Akhtar,Hindi,92.15,7.5,5243
+530,Queen 530,Musical,"Ranbir Kapoor, Priyanka Chopra",Zoya Akhtar,Hindi,81.21,6.3,5757
+531,Zindagi Na Milegi Dobara 531,Historical,"Salman Khan, Alia Bhatt",Anurag Kashyap,Hindi,84.72,6.5,1990
+532,Barfi! 532,Biography,"Alia Bhatt, Deepika Padukone",Imtiaz Ali,Hindi,78.53,8,6939
+533,Gully Boy 533,Musical,"Ranveer Singh, Katrina Kaif",Rajkumar Hirani,Hindi,76.14,5.1,2481
+534,Sholay 534,Action,"Ranbir Kapoor, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,99.18,8.1,2499
+535,Taare Zameen Par 535,Action,"Ranveer Singh, Ranbir Kapoor",Anurag Kashyap,Hindi,51.62,8.7,1779
+536,Swades 536,Musical,"Ranbir Kapoor, Alia Bhatt",Ashutosh Gowariker,Hindi,61.88,8.5,4812
+537,Queen 537,Action,"Katrina Kaif, Priyanka Chopra",Ashutosh Gowariker,Hindi,97.84,9.4,5222
+538,Bajrangi Bhaijaan 538,Action,"Aamir Khan, Ranveer Singh",Zoya Akhtar,Hindi,81.03,8.5,7359
+539,Taare Zameen Par 539,Comedy,"Kareena Kapoor, Alia Bhatt",Imtiaz Ali,Hindi,59.82,8.3,3270
+540,Andaz Apna Apna 540,Adventure,"Salman Khan, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,98.12,8.3,2055
+541,Chak De! India 541,Action,"Katrina Kaif, Ranveer Singh",Anurag Kashyap,Hindi,63.21,5.7,4278
+542,Sholay 542,Biography,"Deepika Padukone, Salman Khan",Rajkumar Hirani,Hindi,57.69,6.5,933
+543,Barfi! 543,Romance,"Deepika Padukone, Alia Bhatt",Sanjay Leela Bhansali,Hindi,53.64,8.2,8708
+544,3 Idiots 544,Historical,"Alia Bhatt, Shah Rukh Khan",Anurag Kashyap,Hindi,57.97,7.4,6709
+545,Dangal 545,Biography,"Ranbir Kapoor, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,66.55,6.3,8791
+546,Dilwale Dulhania Le Jayenge 546,Musical,"Aamir Khan, Shah Rukh Khan",Sanjay Leela Bhansali,Hindi,72.28,9.1,4094
+547,Sholay 547,Biography,"Katrina Kaif, Shah Rukh Khan",Ashutosh Gowariker,Hindi,62.83,8.3,504
+548,Zindagi Na Milegi Dobara 548,Musical,"Kareena Kapoor, Alia Bhatt",Anurag Kashyap,Hindi,72.28,5.2,3254
+549,PK 549,Musical,"Shah Rukh Khan, Priyanka Chopra",Rakesh Omprakash Mehra,Hindi,98.58,8.5,8836
+550,Sholay 550,Drama,"Ranbir Kapoor, Priyanka Chopra",Ashutosh Gowariker,Hindi,91.78,5.9,7230
+551,Gully Boy 551,Drama,"Salman Khan, Aamir Khan",Kabir Khan,Hindi,85.84,5.2,1300
+552,Sholay 552,Historical,"Ranveer Singh, Alia Bhatt",Karan Johar,Hindi,78.75,6,4337
+553,Chak De! India 553,Sports,"Deepika Padukone, Katrina Kaif",Ashutosh Gowariker,Hindi,65.82,6.8,2038
+554,Bajrangi Bhaijaan 554,Action,"Priyanka Chopra, Shah Rukh Khan",Imtiaz Ali,Hindi,52.28,8.8,5960
+555,Zindagi Na Milegi Dobara 555,Musical,"Shah Rukh Khan, Ranveer Singh",Farhan Akhtar,Hindi,80.33,6.3,7270
+556,Chak De! India 556,Sports,"Aamir Khan, Deepika Padukone",Rakesh Omprakash Mehra,Hindi,76.67,5.6,6506
+557,Barfi! 557,Musical,"Ranveer Singh, Salman Khan",Farhan Akhtar,Hindi,83.86,9.1,6213
+558,Sholay 558,Musical,"Alia Bhatt, Salman Khan",Karan Johar,Hindi,52.09,7.6,6556
+559,Bajrangi Bhaijaan 559,Musical,"Shah Rukh Khan, Ranveer Singh",Zoya Akhtar,Hindi,87.41,9.1,5733
+560,3 Idiots 560,Sports,"Alia Bhatt, Salman Khan",Rakesh Omprakash Mehra,Hindi,59.2,7.8,4240
+561,3 Idiots 561,Drama,"Salman Khan, Aamir Khan",Anurag Kashyap,Hindi,73.06,7.5,4862
+562,Gully Boy 562,Drama,"Ranveer Singh, Shah Rukh Khan",Zoya Akhtar,Hindi,86.28,7.2,5520
+563,PK 563,Historical,"Ranbir Kapoor, Shah Rukh Khan",Farhan Akhtar,Hindi,80.98,9.1,5306
+564,Dilwale Dulhania Le Jayenge 564,Adventure,"Kareena Kapoor, Ranveer Singh",Imtiaz Ali,Hindi,57.62,7.6,5282
+565,Chak De! India 565,Historical,"Aamir Khan, Kareena Kapoor",Zoya Akhtar,Hindi,89.28,8.2,7245
+566,Andaz Apna Apna 566,Biography,"Salman Khan, Kareena Kapoor",Kabir Khan,Hindi,73.14,6.6,5104
+567,Dilwale Dulhania Le Jayenge 567,Musical,"Shah Rukh Khan, Salman Khan",Imtiaz Ali,Hindi,54.1,6.3,2393
+568,Zindagi Na Milegi Dobara 568,Musical,"Ranbir Kapoor, Ranveer Singh",Karan Johar,Hindi,86.37,9,8409
+569,Gully Boy 569,Action,"Priyanka Chopra, Katrina Kaif",Imtiaz Ali,Hindi,60.64,5.2,4369
+570,Bajrangi Bhaijaan 570,Musical,"Deepika Padukone, Salman Khan",Sanjay Leela Bhansali,Hindi,69.62,9,9760
+571,Queen 571,Romance,"Salman Khan, Deepika Padukone",Anurag Kashyap,Hindi,75.52,6.8,8327
+572,Sholay 572,Comedy,"Priyanka Chopra, Salman Khan",Anurag Kashyap,Hindi,57.02,5.7,9379
+573,Swades 573,Historical,"Deepika Padukone, Kareena Kapoor",Rajkumar Hirani,Hindi,60.94,7.2,1129
+574,Andaz Apna Apna 574,Biography,"Ranbir Kapoor, Aamir Khan",Zoya Akhtar,Hindi,75.89,8.6,6458
+575,Dilwale Dulhania Le Jayenge 575,Adventure,"Aamir Khan, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,55.16,9.4,4580
+576,Taare Zameen Par 576,Romance,"Priyanka Chopra, Alia Bhatt",Imtiaz Ali,Hindi,58.69,7.9,6085
+577,Swades 577,Drama,"Alia Bhatt, Ranveer Singh",Ashutosh Gowariker,Hindi,98.63,6,6749
+578,PK 578,Biography,"Deepika Padukone, Priyanka Chopra",Imtiaz Ali,Hindi,50.33,9,7307
+579,Lagaan 579,Comedy,"Shah Rukh Khan, Alia Bhatt",Farhan Akhtar,Hindi,60.58,5.8,6034
+580,Swades 580,Drama,"Ranbir Kapoor, Katrina Kaif",Sanjay Leela Bhansali,Hindi,86.01,7.2,7944
+581,Dilwale Dulhania Le Jayenge 581,Comedy,"Priyanka Chopra, Salman Khan",Ashutosh Gowariker,Hindi,51.12,5.2,9496
+582,Swades 582,Historical,"Salman Khan, Alia Bhatt",Rajkumar Hirani,Hindi,94.54,5.7,2825
+583,Andaz Apna Apna 583,Historical,"Alia Bhatt, Katrina Kaif",Imtiaz Ali,Hindi,98.46,7.9,4744
+584,Dangal 584,Comedy,"Deepika Padukone, Priyanka Chopra",Kabir Khan,Hindi,58.53,8.7,9944
+585,Lagaan 585,Historical,"Priyanka Chopra, Alia Bhatt",Farhan Akhtar,Hindi,58.39,8.1,7529
+586,Swades 586,Drama,"Ranbir Kapoor, Katrina Kaif",Ashutosh Gowariker,Hindi,56.61,5.1,8664
+587,Taare Zameen Par 587,Musical,"Katrina Kaif, Salman Khan",Imtiaz Ali,Hindi,54.81,7.1,9927
+588,Sholay 588,Musical,"Alia Bhatt, Shah Rukh Khan",Karan Johar,Hindi,74.11,5.6,9987
+589,Bajrangi Bhaijaan 589,Action,"Katrina Kaif, Alia Bhatt",Ashutosh Gowariker,Hindi,68.52,5.2,8780
+590,Chak De! India 590,Comedy,"Deepika Padukone, Katrina Kaif",Sanjay Leela Bhansali,Hindi,79.45,8.3,9539
+591,Dangal 591,Sports,"Salman Khan, Ranveer Singh",Kabir Khan,Hindi,88.29,9.1,1473
+592,Andaz Apna Apna 592,Musical,"Katrina Kaif, Ranveer Singh",Zoya Akhtar,Hindi,50.27,8.3,216
+593,Swades 593,Musical,"Shah Rukh Khan, Alia Bhatt",Rajkumar Hirani,Hindi,68.75,5.9,5275
+594,Chak De! India 594,Biography,"Shah Rukh Khan, Salman Khan",Ashutosh Gowariker,Hindi,82.58,6.1,8883
+595,Chak De! India 595,Biography,"Priyanka Chopra, Ranveer Singh",Ashutosh Gowariker,Hindi,87.75,6.9,9235
+596,Dilwale Dulhania Le Jayenge 596,Historical,"Kareena Kapoor, Alia Bhatt",Anurag Kashyap,Hindi,74.19,9.4,9564
+597,PK 597,Sports,"Salman Khan, Shah Rukh Khan",Zoya Akhtar,Hindi,72.33,8.1,2750
+598,Dangal 598,Comedy,"Alia Bhatt, Katrina Kaif",Sanjay Leela Bhansali,Hindi,90.04,7.8,952
+599,Lagaan 599,Sports,"Aamir Khan, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,73.58,7.7,1544
+600,Dangal 600,Romance,"Ranbir Kapoor, Kareena Kapoor",Karan Johar,Hindi,80.45,8.3,6664
+601,Swades 601,Musical,"Ranveer Singh, Aamir Khan",Rakesh Omprakash Mehra,Hindi,82.01,7,3404
+602,Taare Zameen Par 602,Musical,"Ranveer Singh, Ranbir Kapoor",Rajkumar Hirani,Hindi,89.2,7.3,3895
+603,Swades 603,Historical,"Aamir Khan, Kareena Kapoor",Zoya Akhtar,Hindi,82.75,9.4,1522
+604,Andaz Apna Apna 604,Sports,"Kareena Kapoor, Katrina Kaif",Ashutosh Gowariker,Hindi,79.3,7.3,1224
+605,Zindagi Na Milegi Dobara 605,Drama,"Alia Bhatt, Ranveer Singh",Anurag Kashyap,Hindi,95.75,6.6,4630
+606,3 Idiots 606,Comedy,"Deepika Padukone, Katrina Kaif",Imtiaz Ali,Hindi,50.23,5.8,8394
+607,Dangal 607,Musical,"Shah Rukh Khan, Alia Bhatt",Farhan Akhtar,Hindi,67,5.5,8509
+608,Andaz Apna Apna 608,Musical,"Priyanka Chopra, Ranveer Singh",Kabir Khan,Hindi,98.3,7.5,4085
+609,Barfi! 609,Biography,"Deepika Padukone, Priyanka Chopra",Imtiaz Ali,Hindi,93.1,7.2,4324
+610,Dangal 610,Sports,"Ranbir Kapoor, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,70.62,6.6,8876
+611,Sholay 611,Romance,"Ranbir Kapoor, Ranveer Singh",Karan Johar,Hindi,69.95,8.4,5703
+612,Dangal 612,Musical,"Salman Khan, Deepika Padukone",Sanjay Leela Bhansali,Hindi,67.68,9,4508
+613,Lagaan 613,Comedy,"Deepika Padukone, Ranbir Kapoor",Zoya Akhtar,Hindi,86.77,8.9,3487
+614,3 Idiots 614,Comedy,"Ranbir Kapoor, Kareena Kapoor",Rakesh Omprakash Mehra,Hindi,88.95,5.5,1385
+615,Gully Boy 615,Adventure,"Priyanka Chopra, Aamir Khan",Anurag Kashyap,Hindi,97.9,8.8,6181
+616,Swades 616,Biography,"Deepika Padukone, Ranveer Singh",Kabir Khan,Hindi,59.14,8.4,8474
+617,Andaz Apna Apna 617,Sports,"Ranbir Kapoor, Salman Khan",Rajkumar Hirani,Hindi,76.29,6.9,8959
+618,Sholay 618,Musical,"Kareena Kapoor, Katrina Kaif",Rakesh Omprakash Mehra,Hindi,72.86,5.5,8590
+619,Dilwale Dulhania Le Jayenge 619,Biography,"Aamir Khan, Priyanka Chopra",Zoya Akhtar,Hindi,68.97,5.5,6024
+620,Swades 620,Romance,"Salman Khan, Alia Bhatt",Farhan Akhtar,Hindi,61.86,7.1,5721
+621,PK 621,Historical,"Deepika Padukone, Katrina Kaif",Zoya Akhtar,Hindi,70.95,8.4,6081
+622,Taare Zameen Par 622,Sports,"Ranveer Singh, Deepika Padukone",Rakesh Omprakash Mehra,Hindi,78.57,9.4,3844
+623,Taare Zameen Par 623,Drama,"Ranveer Singh, Ranbir Kapoor",Anurag Kashyap,Hindi,71.61,6.7,2489
+624,Barfi! 624,Historical,"Deepika Padukone, Aamir Khan",Rakesh Omprakash Mehra,Hindi,71.08,5.6,8570
+625,Bajrangi Bhaijaan 625,Biography,"Deepika Padukone, Ranveer Singh",Farhan Akhtar,Hindi,78.11,7.6,6627
+626,Dangal 626,Historical,"Aamir Khan, Ranbir Kapoor",Farhan Akhtar,Hindi,73.83,7.8,7470
+627,Queen 627,Biography,"Ranveer Singh, Kareena Kapoor",Sanjay Leela Bhansali,Hindi,78.02,9.2,4322
+628,PK 628,Action,"Katrina Kaif, Shah Rukh Khan",Sanjay Leela Bhansali,Hindi,93.37,9.3,3359
+629,Swades 629,Musical,"Salman Khan, Ranveer Singh",Sanjay Leela Bhansali,Hindi,66.25,7.3,7422
+630,Zindagi Na Milegi Dobara 630,Drama,"Katrina Kaif, Ranveer Singh",Kabir Khan,Hindi,81.59,5.7,2845
+631,Gully Boy 631,Biography,"Katrina Kaif, Priyanka Chopra",Karan Johar,Hindi,53.96,6.5,5236
+632,PK 632,Romance,"Ranveer Singh, Katrina Kaif",Farhan Akhtar,Hindi,94.38,8.5,6050
+633,Queen 633,Musical,"Deepika Padukone, Katrina Kaif",Rakesh Omprakash Mehra,Hindi,59.19,5.1,3944
+634,Gully Boy 634,Romance,"Shah Rukh Khan, Ranbir Kapoor",Rakesh Omprakash Mehra,Hindi,69.85,5.4,7852
+635,Bajrangi Bhaijaan 635,Action,"Aamir Khan, Katrina Kaif",Anurag Kashyap,Hindi,88.25,5.4,4400
+636,Swades 636,Historical,"Shah Rukh Khan, Katrina Kaif",Farhan Akhtar,Hindi,61.47,8.3,7360
+637,Gully Boy 637,Historical,"Salman Khan, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,51.43,8,5428
+638,Taare Zameen Par 638,Adventure,"Deepika Padukone, Alia Bhatt",Farhan Akhtar,Hindi,77.43,5.6,8935
+639,Lagaan 639,Adventure,"Priyanka Chopra, Katrina Kaif",Anurag Kashyap,Hindi,81.99,7.4,5788
+640,Dilwale Dulhania Le Jayenge 640,Musical,"Ranbir Kapoor, Shah Rukh Khan",Kabir Khan,Hindi,65.39,6.9,2651
+641,Andaz Apna Apna 641,Action,"Aamir Khan, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,67.19,7.1,236
+642,Queen 642,Adventure,"Deepika Padukone, Ranveer Singh",Rajkumar Hirani,Hindi,88.29,8.6,9881
+643,3 Idiots 643,Action,"Alia Bhatt, Kareena Kapoor",Zoya Akhtar,Hindi,70.59,7.5,6567
+644,3 Idiots 644,Historical,"Katrina Kaif, Priyanka Chopra",Zoya Akhtar,Hindi,63.15,6.9,4024
+645,Bajrangi Bhaijaan 645,Romance,"Ranveer Singh, Alia Bhatt",Farhan Akhtar,Hindi,70.65,8.8,3088
+646,Lagaan 646,Romance,"Shah Rukh Khan, Deepika Padukone",Imtiaz Ali,Hindi,72.64,8.2,8160
+647,3 Idiots 647,Biography,"Aamir Khan, Salman Khan",Rajkumar Hirani,Hindi,98.49,5.1,1775
+648,Andaz Apna Apna 648,Romance,"Salman Khan, Deepika Padukone",Rajkumar Hirani,Hindi,61.64,5.7,8186
+649,3 Idiots 649,Biography,"Katrina Kaif, Ranveer Singh",Kabir Khan,Hindi,99.9,7.1,619
+650,PK 650,Drama,"Salman Khan, Aamir Khan",Farhan Akhtar,Hindi,88.78,5.3,7802
+651,Lagaan 651,Comedy,"Ranveer Singh, Katrina Kaif",Rajkumar Hirani,Hindi,56.1,8.5,4178
+652,Chak De! India 652,Adventure,"Ranbir Kapoor, Aamir Khan",Zoya Akhtar,Hindi,73.04,8.5,8638
+653,Gully Boy 653,Comedy,"Deepika Padukone, Katrina Kaif",Farhan Akhtar,Hindi,96.81,5.7,791
+654,Queen 654,Musical,"Alia Bhatt, Shah Rukh Khan",Farhan Akhtar,Hindi,74.06,6.3,6005
+655,Zindagi Na Milegi Dobara 655,Action,"Ranbir Kapoor, Shah Rukh Khan",Zoya Akhtar,Hindi,81.65,6.5,2842
+656,Barfi! 656,Romance,"Priyanka Chopra, Shah Rukh Khan",Ashutosh Gowariker,Hindi,89.46,5,788
+657,Swades 657,Adventure,"Priyanka Chopra, Salman Khan",Sanjay Leela Bhansali,Hindi,88.54,6.1,8290
+658,Dangal 658,Biography,"Aamir Khan, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,82.23,8.2,1859
+659,Lagaan 659,Adventure,"Ranbir Kapoor, Kareena Kapoor",Anurag Kashyap,Hindi,89.43,8.4,7287
+660,Queen 660,Comedy,"Aamir Khan, Katrina Kaif",Sanjay Leela Bhansali,Hindi,86.22,6.1,746
+661,Dilwale Dulhania Le Jayenge 661,Adventure,"Alia Bhatt, Ranveer Singh",Anurag Kashyap,Hindi,84.85,5.9,3157
+662,Bajrangi Bhaijaan 662,Biography,"Kareena Kapoor, Deepika Padukone",Farhan Akhtar,Hindi,93.38,7.7,9185
+663,Lagaan 663,Drama,"Alia Bhatt, Salman Khan",Kabir Khan,Hindi,64.78,6.2,6114
+664,Dilwale Dulhania Le Jayenge 664,Action,"Alia Bhatt, Katrina Kaif",Rakesh Omprakash Mehra,Hindi,94.15,7.8,6065
+665,Barfi! 665,Comedy,"Kareena Kapoor, Shah Rukh Khan",Anurag Kashyap,Hindi,90.95,5.9,8251
+666,Barfi! 666,Musical,"Salman Khan, Ranveer Singh",Sanjay Leela Bhansali,Hindi,70.49,6.4,1677
+667,Bajrangi Bhaijaan 667,Drama,"Aamir Khan, Salman Khan",Rakesh Omprakash Mehra,Hindi,93.67,5.9,8052
+668,3 Idiots 668,Drama,"Aamir Khan, Katrina Kaif",Kabir Khan,Hindi,76.29,8.2,4293
+669,Sholay 669,Biography,"Ranbir Kapoor, Shah Rukh Khan",Rajkumar Hirani,Hindi,96.51,5.9,8151
+670,Zindagi Na Milegi Dobara 670,Drama,"Deepika Padukone, Aamir Khan",Sanjay Leela Bhansali,Hindi,77.9,9.2,6914
+671,Taare Zameen Par 671,Biography,"Aamir Khan, Ranveer Singh",Anurag Kashyap,Hindi,52.03,5.3,5079
+672,Dangal 672,Comedy,"Alia Bhatt, Shah Rukh Khan",Karan Johar,Hindi,86.26,7.4,3204
+673,3 Idiots 673,Musical,"Ranbir Kapoor, Salman Khan",Anurag Kashyap,Hindi,87.46,6.9,1828
+674,Barfi! 674,Biography,"Deepika Padukone, Katrina Kaif",Karan Johar,Hindi,58.34,5.8,6679
+675,Bajrangi Bhaijaan 675,Biography,"Salman Khan, Alia Bhatt",Imtiaz Ali,Hindi,72.15,6.6,5263
+676,Bajrangi Bhaijaan 676,Biography,"Kareena Kapoor, Katrina Kaif",Ashutosh Gowariker,Hindi,91.31,6.5,4043
+677,Swades 677,Musical,"Ranbir Kapoor, Katrina Kaif",Anurag Kashyap,Hindi,96.31,6.1,7512
+678,Dilwale Dulhania Le Jayenge 678,Sports,"Aamir Khan, Priyanka Chopra",Farhan Akhtar,Hindi,79.79,7.3,5045
+679,Sholay 679,Romance,"Ranbir Kapoor, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,51.09,8.7,4621
+680,Zindagi Na Milegi Dobara 680,Musical,"Alia Bhatt, Priyanka Chopra",Imtiaz Ali,Hindi,96.3,5.7,718
+681,Dilwale Dulhania Le Jayenge 681,Biography,"Salman Khan, Priyanka Chopra",Farhan Akhtar,Hindi,68.35,7.6,3917
+682,Andaz Apna Apna 682,Romance,"Shah Rukh Khan, Katrina Kaif",Imtiaz Ali,Hindi,95.89,8.3,5419
+683,Barfi! 683,Adventure,"Salman Khan, Deepika Padukone",Imtiaz Ali,Hindi,90.98,5.4,5021
+684,Sholay 684,Sports,"Shah Rukh Khan, Aamir Khan",Sanjay Leela Bhansali,Hindi,67.4,8.7,6924
+685,Zindagi Na Milegi Dobara 685,Drama,"Ranbir Kapoor, Aamir Khan",Ashutosh Gowariker,Hindi,52.71,7.4,5331
+686,Bajrangi Bhaijaan 686,Historical,"Kareena Kapoor, Alia Bhatt",Zoya Akhtar,Hindi,57.66,8,6536
+687,Dilwale Dulhania Le Jayenge 687,Musical,"Shah Rukh Khan, Ranbir Kapoor",Ashutosh Gowariker,Hindi,64.49,6.8,2265
+688,PK 688,Drama,"Deepika Padukone, Aamir Khan",Anurag Kashyap,Hindi,69.96,5.4,8321
+689,Chak De! India 689,Historical,"Salman Khan, Deepika Padukone",Anurag Kashyap,Hindi,59.91,6.8,9460
+690,3 Idiots 690,Musical,"Priyanka Chopra, Alia Bhatt",Zoya Akhtar,Hindi,62.12,6.2,7146
+691,PK 691,Drama,"Shah Rukh Khan, Katrina Kaif",Ashutosh Gowariker,Hindi,68.26,5.9,5744
+692,Swades 692,Action,"Ranveer Singh, Salman Khan",Sanjay Leela Bhansali,Hindi,80.81,9.5,7345
+693,Swades 693,Historical,"Deepika Padukone, Aamir Khan",Zoya Akhtar,Hindi,59.98,6.7,1505
+694,Dangal 694,Action,"Ranbir Kapoor, Salman Khan",Farhan Akhtar,Hindi,50.69,8.1,1923
+695,Andaz Apna Apna 695,Adventure,"Deepika Padukone, Aamir Khan",Sanjay Leela Bhansali,Hindi,60.45,7.4,3439
+696,Bajrangi Bhaijaan 696,Musical,"Ranveer Singh, Alia Bhatt",Kabir Khan,Hindi,81.15,9.5,401
+697,Chak De! India 697,Musical,"Aamir Khan, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,53.01,5.9,4544
+698,Sholay 698,Adventure,"Aamir Khan, Shah Rukh Khan",Ashutosh Gowariker,Hindi,83.02,8,6001
+699,Taare Zameen Par 699,Drama,"Aamir Khan, Ranveer Singh",Ashutosh Gowariker,Hindi,61.56,6.7,1731
+700,Zindagi Na Milegi Dobara 700,Biography,"Deepika Padukone, Alia Bhatt",Karan Johar,Hindi,59.32,7.3,7603
+701,Bajrangi Bhaijaan 701,Action,"Aamir Khan, Ranbir Kapoor",Anurag Kashyap,Hindi,65.25,7.2,2672
+702,Sholay 702,Biography,"Kareena Kapoor, Priyanka Chopra",Farhan Akhtar,Hindi,61.81,9.4,8312
+703,Andaz Apna Apna 703,Action,"Ranveer Singh, Katrina Kaif",Rajkumar Hirani,Hindi,97.21,9.3,3795
+704,Lagaan 704,Biography,"Katrina Kaif, Salman Khan",Karan Johar,Hindi,86.49,7.3,3826
+705,Chak De! India 705,Comedy,"Priyanka Chopra, Salman Khan",Ashutosh Gowariker,Hindi,98.53,9.1,5495
+706,Dilwale Dulhania Le Jayenge 706,Musical,"Salman Khan, Ranbir Kapoor",Rakesh Omprakash Mehra,Hindi,79.05,8.1,3414
+707,Taare Zameen Par 707,Historical,"Ranveer Singh, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,71.5,9.1,2478
+708,Gully Boy 708,Historical,"Kareena Kapoor, Shah Rukh Khan",Anurag Kashyap,Hindi,76.65,8.2,3116
+709,PK 709,Historical,"Aamir Khan, Kareena Kapoor",Ashutosh Gowariker,Hindi,98.06,6.4,4585
+710,Lagaan 710,Comedy,"Shah Rukh Khan, Salman Khan",Rakesh Omprakash Mehra,Hindi,51.31,9.4,4472
+711,Swades 711,Comedy,"Priyanka Chopra, Ranbir Kapoor",Zoya Akhtar,Hindi,84.37,6.6,7908
+712,Lagaan 712,Musical,"Priyanka Chopra, Deepika Padukone",Sanjay Leela Bhansali,Hindi,59.2,6.7,7863
+713,Lagaan 713,Historical,"Ranbir Kapoor, Priyanka Chopra",Rajkumar Hirani,Hindi,70.43,9.4,4521
+714,Chak De! India 714,Comedy,"Ranbir Kapoor, Priyanka Chopra",Karan Johar,Hindi,58.85,9.3,7297
+715,Taare Zameen Par 715,Adventure,"Kareena Kapoor, Deepika Padukone",Zoya Akhtar,Hindi,71.38,8.5,6332
+716,Queen 716,Biography,"Katrina Kaif, Alia Bhatt",Anurag Kashyap,Hindi,82.07,8.2,730
+717,Bajrangi Bhaijaan 717,Drama,"Deepika Padukone, Priyanka Chopra",Rajkumar Hirani,Hindi,93.89,6.1,8912
+718,Chak De! India 718,Action,"Alia Bhatt, Katrina Kaif",Anurag Kashyap,Hindi,88.26,9.3,3210
+719,Andaz Apna Apna 719,Adventure,"Katrina Kaif, Ranveer Singh",Farhan Akhtar,Hindi,73.07,6.9,993
+720,Queen 720,Musical,"Salman Khan, Deepika Padukone",Kabir Khan,Hindi,54.52,7.3,3045
+721,Barfi! 721,Musical,"Salman Khan, Katrina Kaif",Ashutosh Gowariker,Hindi,66.17,5.1,7533
+722,Swades 722,Comedy,"Deepika Padukone, Shah Rukh Khan",Farhan Akhtar,Hindi,66.2,7.9,2786
+723,Queen 723,Drama,"Shah Rukh Khan, Priyanka Chopra",Kabir Khan,Hindi,81.7,5.4,6392
+724,Queen 724,Musical,"Priyanka Chopra, Salman Khan",Ashutosh Gowariker,Hindi,77.52,5.2,2899
+725,Zindagi Na Milegi Dobara 725,Biography,"Priyanka Chopra, Salman Khan",Rakesh Omprakash Mehra,Hindi,93.44,5.8,940
+726,Chak De! India 726,Romance,"Ranveer Singh, Deepika Padukone",Farhan Akhtar,Hindi,81.32,5.5,2255
+727,3 Idiots 727,Action,"Priyanka Chopra, Ranveer Singh",Rajkumar Hirani,Hindi,72.93,8.8,9004
+728,Barfi! 728,Action,"Priyanka Chopra, Deepika Padukone",Zoya Akhtar,Hindi,60.84,8,7534
+729,Chak De! India 729,Adventure,"Shah Rukh Khan, Aamir Khan",Zoya Akhtar,Hindi,94.11,6.3,9234
+730,Taare Zameen Par 730,Comedy,"Aamir Khan, Salman Khan",Rakesh Omprakash Mehra,Hindi,52.75,6.6,2481
+731,Taare Zameen Par 731,Action,"Priyanka Chopra, Ranveer Singh",Sanjay Leela Bhansali,Hindi,96.02,5.2,6931
+732,Lagaan 732,Historical,"Ranveer Singh, Alia Bhatt",Rakesh Omprakash Mehra,Hindi,98.31,8.4,6001
+733,Zindagi Na Milegi Dobara 733,Action,"Shah Rukh Khan, Ranveer Singh",Sanjay Leela Bhansali,Hindi,68.43,6.7,1208
+734,Barfi! 734,Sports,"Alia Bhatt, Shah Rukh Khan",Farhan Akhtar,Hindi,73.54,5.5,4596
+735,PK 735,Musical,"Katrina Kaif, Alia Bhatt",Zoya Akhtar,Hindi,84.79,7.8,1890
+736,Swades 736,Musical,"Shah Rukh Khan, Deepika Padukone",Imtiaz Ali,Hindi,96.69,9.4,4805
+737,Chak De! India 737,Biography,"Ranveer Singh, Alia Bhatt",Imtiaz Ali,Hindi,99.75,6.6,2225
+738,Swades 738,Adventure,"Alia Bhatt, Deepika Padukone",Kabir Khan,Hindi,90.4,9,3912
+739,Queen 739,Romance,"Ranbir Kapoor, Aamir Khan",Karan Johar,Hindi,51.2,7.8,2032
+740,Queen 740,Comedy,"Priyanka Chopra, Katrina Kaif",Ashutosh Gowariker,Hindi,52.27,6.6,3578
+741,Sholay 741,Comedy,"Ranveer Singh, Priyanka Chopra",Karan Johar,Hindi,65.39,7.3,5407
+742,Barfi! 742,Action,"Shah Rukh Khan, Kareena Kapoor",Sanjay Leela Bhansali,Hindi,69.8,7.6,577
+743,Taare Zameen Par 743,Historical,"Ranbir Kapoor, Kareena Kapoor",Sanjay Leela Bhansali,Hindi,96.11,7.2,7874
+744,Barfi! 744,Action,"Salman Khan, Deepika Padukone",Rakesh Omprakash Mehra,Hindi,81.36,9,8897
+745,Zindagi Na Milegi Dobara 745,Biography,"Deepika Padukone, Katrina Kaif",Rajkumar Hirani,Hindi,91.76,6.3,5269
+746,Bajrangi Bhaijaan 746,Musical,"Aamir Khan, Ranbir Kapoor",Imtiaz Ali,Hindi,84.27,8.6,5893
+747,Dangal 747,Historical,"Ranveer Singh, Aamir Khan",Sanjay Leela Bhansali,Hindi,99.18,7.8,2819
+748,Swades 748,Sports,"Salman Khan, Shah Rukh Khan",Farhan Akhtar,Hindi,85.26,6.4,618
+749,Andaz Apna Apna 749,Sports,"Shah Rukh Khan, Deepika Padukone",Zoya Akhtar,Hindi,68.58,8.7,5058
+750,3 Idiots 750,Musical,"Ranveer Singh, Salman Khan",Karan Johar,Hindi,68.71,5.2,3411
+751,Zindagi Na Milegi Dobara 751,Drama,"Deepika Padukone, Alia Bhatt",Rajkumar Hirani,Hindi,89.95,9.1,2624
+752,3 Idiots 752,Biography,"Deepika Padukone, Alia Bhatt",Farhan Akhtar,Hindi,88.78,5.6,1709
+753,Taare Zameen Par 753,Musical,"Salman Khan, Ranbir Kapoor",Rajkumar Hirani,Hindi,72.97,8.2,8658
+754,Dangal 754,Action,"Ranveer Singh, Aamir Khan",Imtiaz Ali,Hindi,93.59,6.5,855
+755,Dangal 755,Musical,"Ranveer Singh, Aamir Khan",Imtiaz Ali,Hindi,87.92,7.9,3538
+756,PK 756,Comedy,"Ranbir Kapoor, Ranveer Singh",Farhan Akhtar,Hindi,76.61,8.5,2027
+757,Andaz Apna Apna 757,Historical,"Salman Khan, Ranveer Singh",Karan Johar,Hindi,50.76,7.8,8522
+758,Dangal 758,Comedy,"Alia Bhatt, Kareena Kapoor",Anurag Kashyap,Hindi,65.92,5.6,4741
+759,Swades 759,Comedy,"Salman Khan, Shah Rukh Khan",Farhan Akhtar,Hindi,80.66,6.5,7368
+760,Sholay 760,Historical,"Aamir Khan, Deepika Padukone",Rajkumar Hirani,Hindi,55.3,5.2,7087
+761,Chak De! India 761,Historical,"Priyanka Chopra, Deepika Padukone",Imtiaz Ali,Hindi,67.78,6.5,3346
+762,Queen 762,Musical,"Shah Rukh Khan, Deepika Padukone",Imtiaz Ali,Hindi,56.59,8.7,7772
+763,Dangal 763,Adventure,"Ranveer Singh, Deepika Padukone",Kabir Khan,Hindi,61.58,6,4327
+764,Zindagi Na Milegi Dobara 764,Biography,"Katrina Kaif, Salman Khan",Sanjay Leela Bhansali,Hindi,89.44,9,7526
+765,Dilwale Dulhania Le Jayenge 765,Action,"Shah Rukh Khan, Deepika Padukone",Karan Johar,Hindi,67.57,7.1,2898
+766,Andaz Apna Apna 766,Biography,"Priyanka Chopra, Salman Khan",Anurag Kashyap,Hindi,55.15,8.7,1852
+767,PK 767,Musical,"Shah Rukh Khan, Ranveer Singh",Anurag Kashyap,Hindi,73.05,7.7,4008
+768,Swades 768,Comedy,"Alia Bhatt, Salman Khan",Kabir Khan,Hindi,69.19,6.5,9782
+769,Chak De! India 769,Sports,"Priyanka Chopra, Kareena Kapoor",Anurag Kashyap,Hindi,84.71,5.8,1376
+770,Queen 770,Adventure,"Shah Rukh Khan, Deepika Padukone",Sanjay Leela Bhansali,Hindi,77.75,8.7,2986
+771,Andaz Apna Apna 771,Sports,"Shah Rukh Khan, Priyanka Chopra",Imtiaz Ali,Hindi,88.57,6.7,8198
+772,Gully Boy 772,Action,"Shah Rukh Khan, Ranbir Kapoor",Rakesh Omprakash Mehra,Hindi,94.36,9.1,103
+773,Barfi! 773,Historical,"Salman Khan, Deepika Padukone",Anurag Kashyap,Hindi,64.58,7.8,7426
+774,3 Idiots 774,Comedy,"Kareena Kapoor, Ranveer Singh",Imtiaz Ali,Hindi,89.72,8.1,7222
+775,Queen 775,Biography,"Shah Rukh Khan, Aamir Khan",Imtiaz Ali,Hindi,99.32,6.8,2189
+776,Taare Zameen Par 776,Romance,"Aamir Khan, Kareena Kapoor",Anurag Kashyap,Hindi,98.39,5,9275
+777,Taare Zameen Par 777,Biography,"Shah Rukh Khan, Ranveer Singh",Rajkumar Hirani,Hindi,61.76,8.2,6559
+778,Gully Boy 778,Biography,"Katrina Kaif, Priyanka Chopra",Ashutosh Gowariker,Hindi,71.76,6,2941
+779,Dilwale Dulhania Le Jayenge 779,Historical,"Ranbir Kapoor, Alia Bhatt",Ashutosh Gowariker,Hindi,92.17,6.6,6935
+780,Lagaan 780,Romance,"Salman Khan, Priyanka Chopra",Rajkumar Hirani,Hindi,53.59,5.1,8074
+781,Gully Boy 781,Sports,"Salman Khan, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,82.11,6.9,7571
+782,Zindagi Na Milegi Dobara 782,Sports,"Priyanka Chopra, Salman Khan",Kabir Khan,Hindi,75.47,7.5,7473
+783,Chak De! India 783,Biography,"Ranbir Kapoor, Salman Khan",Ashutosh Gowariker,Hindi,80.23,7.6,3978
+784,Queen 784,Musical,"Ranveer Singh, Katrina Kaif",Anurag Kashyap,Hindi,78.82,5.2,720
+785,Swades 785,Adventure,"Kareena Kapoor, Shah Rukh Khan",Imtiaz Ali,Hindi,74.08,8.1,2427
+786,Queen 786,Musical,"Ranveer Singh, Deepika Padukone",Anurag Kashyap,Hindi,53.91,9,1549
+787,3 Idiots 787,Adventure,"Shah Rukh Khan, Alia Bhatt",Imtiaz Ali,Hindi,65.62,5.2,5728
+788,Bajrangi Bhaijaan 788,Action,"Deepika Padukone, Priyanka Chopra",Anurag Kashyap,Hindi,95.3,7.6,5531
+789,Chak De! India 789,Biography,"Ranveer Singh, Priyanka Chopra",Rakesh Omprakash Mehra,Hindi,51.77,9.2,5081
+790,Queen 790,Romance,"Aamir Khan, Deepika Padukone",Imtiaz Ali,Hindi,58.45,5.2,4880
+791,Barfi! 791,Action,"Ranveer Singh, Deepika Padukone",Karan Johar,Hindi,56.34,5.3,4652
+792,Andaz Apna Apna 792,Historical,"Priyanka Chopra, Ranveer Singh",Farhan Akhtar,Hindi,92.89,5.1,1927
+793,Swades 793,Historical,"Priyanka Chopra, Salman Khan",Kabir Khan,Hindi,68.49,5.8,3969
+794,Dilwale Dulhania Le Jayenge 794,Historical,"Alia Bhatt, Aamir Khan",Sanjay Leela Bhansali,Hindi,99.2,9.4,9857
+795,Zindagi Na Milegi Dobara 795,Historical,"Deepika Padukone, Katrina Kaif",Ashutosh Gowariker,Hindi,61.9,7,2840
+796,3 Idiots 796,Biography,"Aamir Khan, Ranveer Singh",Karan Johar,Hindi,52.63,7.1,7902
+797,Andaz Apna Apna 797,Adventure,"Alia Bhatt, Ranbir Kapoor",Ashutosh Gowariker,Hindi,84.18,6.8,4402
+798,Lagaan 798,Musical,"Katrina Kaif, Aamir Khan",Farhan Akhtar,Hindi,96.36,7,5272
+799,Bajrangi Bhaijaan 799,Action,"Shah Rukh Khan, Alia Bhatt",Sanjay Leela Bhansali,Hindi,97.81,6.9,4566
+800,PK 800,Romance,"Ranveer Singh, Shah Rukh Khan",Farhan Akhtar,Hindi,82.72,6.8,4061
+801,Queen 801,Comedy,"Alia Bhatt, Kareena Kapoor",Rakesh Omprakash Mehra,Hindi,65.66,5,238
+802,Taare Zameen Par 802,Drama,"Aamir Khan, Katrina Kaif",Karan Johar,Hindi,76.26,8.1,5859
+803,3 Idiots 803,Romance,"Ranveer Singh, Ranbir Kapoor",Rajkumar Hirani,Hindi,51.19,5.4,9834
+804,Gully Boy 804,Comedy,"Priyanka Chopra, Shah Rukh Khan",Karan Johar,Hindi,54.32,7.7,6259
+805,Gully Boy 805,Historical,"Shah Rukh Khan, Salman Khan",Farhan Akhtar,Hindi,64.73,8,1340
+806,Gully Boy 806,Adventure,"Ranveer Singh, Katrina Kaif",Sanjay Leela Bhansali,Hindi,62.87,8.5,4643
+807,Barfi! 807,Action,"Katrina Kaif, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,99.8,6.2,4436
+808,Lagaan 808,Adventure,"Shah Rukh Khan, Deepika Padukone",Zoya Akhtar,Hindi,80.52,5.8,8161
+809,Dangal 809,Historical,"Alia Bhatt, Katrina Kaif",Zoya Akhtar,Hindi,80.7,5.5,7334
+810,Queen 810,Romance,"Shah Rukh Khan, Aamir Khan",Karan Johar,Hindi,53.52,8.3,7405
+811,Sholay 811,Adventure,"Salman Khan, Aamir Khan",Rajkumar Hirani,Hindi,83.23,6.2,5503
+812,Zindagi Na Milegi Dobara 812,Sports,"Priyanka Chopra, Aamir Khan",Anurag Kashyap,Hindi,85.38,8.5,7933
+813,Chak De! India 813,Sports,"Shah Rukh Khan, Alia Bhatt",Zoya Akhtar,Hindi,50.17,9.3,7998
+814,Dangal 814,Musical,"Kareena Kapoor, Priyanka Chopra",Farhan Akhtar,Hindi,70.03,7.8,1585
+815,PK 815,Musical,"Kareena Kapoor, Shah Rukh Khan",Kabir Khan,Hindi,88.02,6.3,3427
+816,Lagaan 816,Musical,"Aamir Khan, Katrina Kaif",Zoya Akhtar,Hindi,64.94,6.8,1849
+817,Gully Boy 817,Biography,"Deepika Padukone, Shah Rukh Khan",Kabir Khan,Hindi,86.77,5.6,3263
+818,Sholay 818,Comedy,"Deepika Padukone, Katrina Kaif",Karan Johar,Hindi,89.64,7.9,8286
+819,Bajrangi Bhaijaan 819,Adventure,"Aamir Khan, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,52.8,8.5,801
+820,Chak De! India 820,Drama,"Ranbir Kapoor, Alia Bhatt",Kabir Khan,Hindi,97,8.9,8891
+821,Lagaan 821,Comedy,"Shah Rukh Khan, Aamir Khan",Rakesh Omprakash Mehra,Hindi,74.44,5.1,850
+822,3 Idiots 822,Historical,"Aamir Khan, Salman Khan",Rajkumar Hirani,Hindi,95.23,8.7,1694
+823,Dilwale Dulhania Le Jayenge 823,Historical,"Priyanka Chopra, Shah Rukh Khan",Karan Johar,Hindi,55.71,7.7,3713
+824,Dangal 824,Comedy,"Katrina Kaif, Kareena Kapoor",Ashutosh Gowariker,Hindi,66.21,9.4,9536
+825,Bajrangi Bhaijaan 825,Historical,"Kareena Kapoor, Ranbir Kapoor",Rajkumar Hirani,Hindi,79.65,6.5,2078
+826,Andaz Apna Apna 826,Historical,"Katrina Kaif, Salman Khan",Sanjay Leela Bhansali,Hindi,77.67,7,9635
+827,Sholay 827,Historical,"Shah Rukh Khan, Katrina Kaif",Rakesh Omprakash Mehra,Hindi,50.78,7.2,204
+828,Sholay 828,Historical,"Shah Rukh Khan, Ranveer Singh",Ashutosh Gowariker,Hindi,84.68,8.6,7898
+829,Queen 829,Historical,"Ranbir Kapoor, Salman Khan",Farhan Akhtar,Hindi,76.15,6.9,2959
+830,Swades 830,Action,"Priyanka Chopra, Salman Khan",Kabir Khan,Hindi,80.6,5.4,5034
+831,PK 831,Sports,"Aamir Khan, Alia Bhatt",Zoya Akhtar,Hindi,59.6,9.4,1667
+832,Swades 832,Biography,"Alia Bhatt, Priyanka Chopra",Zoya Akhtar,Hindi,73.21,7.8,3509
+833,Andaz Apna Apna 833,Action,"Ranbir Kapoor, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,84.26,9.4,7872
+834,Dilwale Dulhania Le Jayenge 834,Historical,"Salman Khan, Aamir Khan",Rajkumar Hirani,Hindi,82.24,6.3,7221
+835,Andaz Apna Apna 835,Biography,"Priyanka Chopra, Deepika Padukone",Rajkumar Hirani,Hindi,55.22,5.2,8904
+836,Lagaan 836,Historical,"Aamir Khan, Deepika Padukone",Anurag Kashyap,Hindi,55.8,9,7387
+837,Swades 837,Biography,"Katrina Kaif, Ranbir Kapoor",Sanjay Leela Bhansali,Hindi,61.5,5.5,3831
+838,Dangal 838,Comedy,"Katrina Kaif, Ranbir Kapoor",Ashutosh Gowariker,Hindi,94.57,5.3,9686
+839,Dilwale Dulhania Le Jayenge 839,Action,"Katrina Kaif, Salman Khan",Zoya Akhtar,Hindi,96.39,7,6446
+840,PK 840,Historical,"Deepika Padukone, Ranbir Kapoor",Sanjay Leela Bhansali,Hindi,98.78,5.9,2184
+841,Sholay 841,Action,"Ranveer Singh, Salman Khan",Karan Johar,Hindi,92.58,7.1,2904
+842,Barfi! 842,Biography,"Ranbir Kapoor, Ranveer Singh",Imtiaz Ali,Hindi,57.84,8.6,2884
+843,Swades 843,Musical,"Ranbir Kapoor, Shah Rukh Khan",Ashutosh Gowariker,Hindi,92.85,7.2,3646
+844,Swades 844,Adventure,"Deepika Padukone, Ranveer Singh",Rajkumar Hirani,Hindi,86.5,8.3,4141
+845,3 Idiots 845,Biography,"Katrina Kaif, Ranbir Kapoor",Imtiaz Ali,Hindi,97.31,9.1,183
+846,Chak De! India 846,Action,"Aamir Khan, Deepika Padukone",Anurag Kashyap,Hindi,51.68,7.4,7952
+847,Barfi! 847,Drama,"Deepika Padukone, Priyanka Chopra",Zoya Akhtar,Hindi,54.15,8.4,6762
+848,3 Idiots 848,Historical,"Kareena Kapoor, Ranveer Singh",Zoya Akhtar,Hindi,82.38,5.4,7960
+849,Gully Boy 849,Romance,"Salman Khan, Deepika Padukone",Imtiaz Ali,Hindi,87.36,5.1,7552
+850,Dilwale Dulhania Le Jayenge 850,Historical,"Katrina Kaif, Salman Khan",Sanjay Leela Bhansali,Hindi,81.34,8.2,122
+851,Taare Zameen Par 851,Drama,"Katrina Kaif, Kareena Kapoor",Anurag Kashyap,Hindi,51.64,6.9,4520
+852,Queen 852,Musical,"Priyanka Chopra, Ranbir Kapoor",Karan Johar,Hindi,81.02,6.5,998
+853,Bajrangi Bhaijaan 853,Biography,"Aamir Khan, Shah Rukh Khan",Ashutosh Gowariker,Hindi,68.28,7.8,6089
+854,PK 854,Historical,"Alia Bhatt, Shah Rukh Khan",Anurag Kashyap,Hindi,85.47,5.9,5587
+855,3 Idiots 855,Musical,"Shah Rukh Khan, Deepika Padukone",Imtiaz Ali,Hindi,93.56,8.2,3793
+856,PK 856,Biography,"Ranveer Singh, Alia Bhatt",Ashutosh Gowariker,Hindi,63.86,5.3,5756
+857,Dilwale Dulhania Le Jayenge 857,Adventure,"Alia Bhatt, Priyanka Chopra",Karan Johar,Hindi,73.51,7.4,8830
+858,Zindagi Na Milegi Dobara 858,Romance,"Deepika Padukone, Kareena Kapoor",Karan Johar,Hindi,59.42,9,1530
+859,Dangal 859,Sports,"Salman Khan, Ranveer Singh",Karan Johar,Hindi,55.47,6.2,2524
+860,Dilwale Dulhania Le Jayenge 860,Historical,"Ranbir Kapoor, Alia Bhatt",Rajkumar Hirani,Hindi,64.66,9.4,8970
+861,Zindagi Na Milegi Dobara 861,Historical,"Deepika Padukone, Kareena Kapoor",Ashutosh Gowariker,Hindi,72.19,7.9,4876
+862,3 Idiots 862,Drama,"Aamir Khan, Ranbir Kapoor",Anurag Kashyap,Hindi,82.23,6.9,5716
+863,Gully Boy 863,Biography,"Deepika Padukone, Alia Bhatt",Anurag Kashyap,Hindi,72.26,6.4,2261
+864,Zindagi Na Milegi Dobara 864,Romance,"Salman Khan, Ranveer Singh",Zoya Akhtar,Hindi,74.21,9.4,875
+865,Lagaan 865,Biography,"Ranveer Singh, Deepika Padukone",Rakesh Omprakash Mehra,Hindi,80.93,5.7,8870
+866,Andaz Apna Apna 866,Historical,"Salman Khan, Priyanka Chopra",Rakesh Omprakash Mehra,Hindi,61.9,5.2,5287
+867,Swades 867,Historical,"Deepika Padukone, Ranveer Singh",Sanjay Leela Bhansali,Hindi,59.22,7.5,668
+868,Gully Boy 868,Biography,"Kareena Kapoor, Salman Khan",Sanjay Leela Bhansali,Hindi,72.42,9.4,8843
+869,Andaz Apna Apna 869,Drama,"Aamir Khan, Katrina Kaif",Kabir Khan,Hindi,88.43,9.3,5346
+870,Lagaan 870,Action,"Alia Bhatt, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,82.36,6.3,4848
+871,Barfi! 871,Historical,"Priyanka Chopra, Deepika Padukone",Sanjay Leela Bhansali,Hindi,84.46,8.3,756
+872,Lagaan 872,Musical,"Shah Rukh Khan, Ranveer Singh",Rajkumar Hirani,Hindi,70.08,8.8,7406
+873,PK 873,Drama,"Kareena Kapoor, Aamir Khan",Imtiaz Ali,Hindi,82.07,7.6,3739
+874,Barfi! 874,Romance,"Ranbir Kapoor, Aamir Khan",Karan Johar,Hindi,76.92,7,1531
+875,Bajrangi Bhaijaan 875,Sports,"Ranbir Kapoor, Deepika Padukone",Sanjay Leela Bhansali,Hindi,80.16,7.3,1018
+876,Zindagi Na Milegi Dobara 876,Biography,"Katrina Kaif, Salman Khan",Ashutosh Gowariker,Hindi,68.48,6.7,4763
+877,PK 877,Biography,"Ranveer Singh, Deepika Padukone",Anurag Kashyap,Hindi,54.38,8.3,7378
+878,Queen 878,Sports,"Deepika Padukone, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,90.28,9.4,7044
+879,Queen 879,Sports,"Salman Khan, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,60.39,7.1,8706
+880,PK 880,Drama,"Priyanka Chopra, Katrina Kaif",Karan Johar,Hindi,50.33,7.9,4578
+881,Chak De! India 881,Historical,"Alia Bhatt, Deepika Padukone",Imtiaz Ali,Hindi,87.76,5.6,3147
+882,Taare Zameen Par 882,Sports,"Ranveer Singh, Alia Bhatt",Kabir Khan,Hindi,52.11,8.7,9688
+883,Andaz Apna Apna 883,Adventure,"Alia Bhatt, Deepika Padukone",Zoya Akhtar,Hindi,51.34,5,4403
+884,Andaz Apna Apna 884,Adventure,"Shah Rukh Khan, Ranveer Singh",Ashutosh Gowariker,Hindi,58.97,9.1,4109
+885,Sholay 885,Drama,"Ranveer Singh, Deepika Padukone",Karan Johar,Hindi,79.94,6.6,7972
+886,Swades 886,Sports,"Ranveer Singh, Deepika Padukone",Karan Johar,Hindi,68.66,8.3,387
+887,Taare Zameen Par 887,Romance,"Salman Khan, Aamir Khan",Rakesh Omprakash Mehra,Hindi,65.98,9,2319
+888,PK 888,Historical,"Aamir Khan, Ranveer Singh",Sanjay Leela Bhansali,Hindi,70.98,9.1,5932
+889,Sholay 889,Romance,"Ranveer Singh, Alia Bhatt",Karan Johar,Hindi,75.69,8.4,3102
+890,Barfi! 890,Drama,"Priyanka Chopra, Salman Khan",Anurag Kashyap,Hindi,66.13,6.4,5032
+891,Andaz Apna Apna 891,Biography,"Shah Rukh Khan, Alia Bhatt",Imtiaz Ali,Hindi,67.58,5.6,2343
+892,Bajrangi Bhaijaan 892,Romance,"Kareena Kapoor, Deepika Padukone",Ashutosh Gowariker,Hindi,67.02,9.1,1778
+893,3 Idiots 893,Historical,"Alia Bhatt, Ranbir Kapoor",Zoya Akhtar,Hindi,89.76,7.5,8712
+894,Taare Zameen Par 894,Musical,"Alia Bhatt, Shah Rukh Khan",Ashutosh Gowariker,Hindi,73.02,5.3,2250
+895,Zindagi Na Milegi Dobara 895,Action,"Deepika Padukone, Kareena Kapoor",Farhan Akhtar,Hindi,84.55,5.6,7340
+896,Zindagi Na Milegi Dobara 896,Musical,"Kareena Kapoor, Salman Khan",Farhan Akhtar,Hindi,51.44,8.7,3743
+897,Lagaan 897,Historical,"Ranbir Kapoor, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,60.49,9.4,7060
+898,Queen 898,Drama,"Shah Rukh Khan, Aamir Khan",Kabir Khan,Hindi,87.87,5.2,1866
+899,Sholay 899,Musical,"Priyanka Chopra, Aamir Khan",Kabir Khan,Hindi,55.95,6.1,1185
+900,Andaz Apna Apna 900,Action,"Shah Rukh Khan, Priyanka Chopra",Imtiaz Ali,Hindi,60.27,9.1,3127
+901,Gully Boy 901,Biography,"Aamir Khan, Shah Rukh Khan",Rakesh Omprakash Mehra,Hindi,92.29,9.2,9598
+902,PK 902,Biography,"Salman Khan, Alia Bhatt",Imtiaz Ali,Hindi,62.09,7.6,1723
+903,Taare Zameen Par 903,Action,"Alia Bhatt, Ranbir Kapoor",Zoya Akhtar,Hindi,98.21,5.8,8900
+904,Sholay 904,Drama,"Ranbir Kapoor, Alia Bhatt",Kabir Khan,Hindi,68.32,7.7,7303
+905,Gully Boy 905,Drama,"Salman Khan, Kareena Kapoor",Ashutosh Gowariker,Hindi,71.2,7.3,6777
+906,Dangal 906,Biography,"Shah Rukh Khan, Deepika Padukone",Karan Johar,Hindi,75.99,7.2,6018
+907,Queen 907,Romance,"Alia Bhatt, Aamir Khan",Karan Johar,Hindi,66.41,5.5,4746
+908,Dilwale Dulhania Le Jayenge 908,Romance,"Deepika Padukone, Ranbir Kapoor",Anurag Kashyap,Hindi,70.36,9.4,7111
+909,3 Idiots 909,Drama,"Deepika Padukone, Kareena Kapoor",Rakesh Omprakash Mehra,Hindi,50.64,8,1823
+910,Chak De! India 910,Adventure,"Alia Bhatt, Shah Rukh Khan",Karan Johar,Hindi,57.17,6.8,9775
+911,Dangal 911,Historical,"Shah Rukh Khan, Kareena Kapoor",Zoya Akhtar,Hindi,66.93,7.7,6723
+912,Dangal 912,Comedy,"Katrina Kaif, Deepika Padukone",Farhan Akhtar,Hindi,88.24,8.4,9826
+913,Andaz Apna Apna 913,Sports,"Kareena Kapoor, Deepika Padukone",Imtiaz Ali,Hindi,97.51,9.4,8479
+914,Andaz Apna Apna 914,Historical,"Deepika Padukone, Shah Rukh Khan",Karan Johar,Hindi,62.53,7.2,2305
+915,Sholay 915,Drama,"Aamir Khan, Shah Rukh Khan",Kabir Khan,Hindi,83.91,9.4,6369
+916,Swades 916,Biography,"Salman Khan, Ranveer Singh",Imtiaz Ali,Hindi,81.16,8.4,8618
+917,Barfi! 917,Adventure,"Deepika Padukone, Ranbir Kapoor",Farhan Akhtar,Hindi,83.1,7.2,4387
+918,Bajrangi Bhaijaan 918,Biography,"Alia Bhatt, Priyanka Chopra",Rajkumar Hirani,Hindi,97.63,5.1,7151
+919,Zindagi Na Milegi Dobara 919,Drama,"Katrina Kaif, Deepika Padukone",Sanjay Leela Bhansali,Hindi,92.64,7,689
+920,Sholay 920,Historical,"Alia Bhatt, Ranveer Singh",Rakesh Omprakash Mehra,Hindi,74.57,5.6,6474
+921,Dilwale Dulhania Le Jayenge 921,Drama,"Priyanka Chopra, Deepika Padukone",Anurag Kashyap,Hindi,84.27,7.6,7897
+922,Bajrangi Bhaijaan 922,Historical,"Alia Bhatt, Aamir Khan",Ashutosh Gowariker,Hindi,63.17,7.7,6289
+923,Swades 923,Biography,"Ranveer Singh, Kareena Kapoor",Rajkumar Hirani,Hindi,51.41,5.2,6103
+924,PK 924,Action,"Kareena Kapoor, Katrina Kaif",Karan Johar,Hindi,71.41,9.5,6849
+925,PK 925,Action,"Ranbir Kapoor, Priyanka Chopra",Zoya Akhtar,Hindi,82.4,7.7,1173
+926,Taare Zameen Par 926,Romance,"Shah Rukh Khan, Kareena Kapoor",Rakesh Omprakash Mehra,Hindi,50.99,6.5,7651
+927,Gully Boy 927,Sports,"Priyanka Chopra, Alia Bhatt",Ashutosh Gowariker,Hindi,63.33,8.1,9733
+928,Sholay 928,Biography,"Katrina Kaif, Priyanka Chopra",Sanjay Leela Bhansali,Hindi,78.63,8.6,1739
+929,Queen 929,Comedy,"Kareena Kapoor, Deepika Padukone",Anurag Kashyap,Hindi,90.57,8,2830
+930,Swades 930,Romance,"Kareena Kapoor, Katrina Kaif",Zoya Akhtar,Hindi,74.85,8.8,1334
+931,Taare Zameen Par 931,Musical,"Ranbir Kapoor, Ranveer Singh",Farhan Akhtar,Hindi,52.38,9.5,6686
+932,Barfi! 932,Comedy,"Priyanka Chopra, Shah Rukh Khan",Imtiaz Ali,Hindi,54.74,6.5,1202
+933,Swades 933,Musical,"Deepika Padukone, Katrina Kaif",Zoya Akhtar,Hindi,67.37,5.3,5045
+934,Bajrangi Bhaijaan 934,Romance,"Katrina Kaif, Alia Bhatt",Sanjay Leela Bhansali,Hindi,60,6.8,8543
+935,Dilwale Dulhania Le Jayenge 935,Musical,"Salman Khan, Aamir Khan",Anurag Kashyap,Hindi,93.14,7.6,3589
+936,Gully Boy 936,Adventure,"Ranveer Singh, Alia Bhatt",Imtiaz Ali,Hindi,92.64,9.1,9375
+937,Queen 937,Action,"Alia Bhatt, Ranbir Kapoor",Sanjay Leela Bhansali,Hindi,73.12,6.1,5019
+938,Taare Zameen Par 938,Sports,"Katrina Kaif, Kareena Kapoor",Karan Johar,Hindi,81.7,8.8,4473
+939,Taare Zameen Par 939,Romance,"Salman Khan, Ranveer Singh",Imtiaz Ali,Hindi,61.81,6.1,2556
+940,3 Idiots 940,Action,"Ranbir Kapoor, Ranveer Singh",Kabir Khan,Hindi,74.27,9.5,7014
+941,Gully Boy 941,Action,"Ranbir Kapoor, Salman Khan",Farhan Akhtar,Hindi,56.82,6.2,4651
+942,Gully Boy 942,Musical,"Salman Khan, Aamir Khan",Kabir Khan,Hindi,89.11,5.2,1475
+943,PK 943,Romance,"Shah Rukh Khan, Katrina Kaif",Sanjay Leela Bhansali,Hindi,83.58,9,6602
+944,Taare Zameen Par 944,Historical,"Ranbir Kapoor, Shah Rukh Khan",Imtiaz Ali,Hindi,86.72,9.2,8651
+945,Gully Boy 945,Musical,"Ranveer Singh, Deepika Padukone",Karan Johar,Hindi,61.9,5.6,5234
+946,PK 946,Sports,"Ranbir Kapoor, Katrina Kaif",Zoya Akhtar,Hindi,57.21,5.8,4598
+947,Dilwale Dulhania Le Jayenge 947,Sports,"Ranveer Singh, Aamir Khan",Kabir Khan,Hindi,76.67,8.1,1950
+948,PK 948,Musical,"Katrina Kaif, Deepika Padukone",Zoya Akhtar,Hindi,98.17,9,2474
+949,PK 949,Adventure,"Kareena Kapoor, Ranveer Singh",Rajkumar Hirani,Hindi,82.27,9.1,670
+950,Taare Zameen Par 950,Action,"Ranbir Kapoor, Ranveer Singh",Anurag Kashyap,Hindi,69.23,7.9,6045
+951,Zindagi Na Milegi Dobara 951,Drama,"Alia Bhatt, Ranbir Kapoor",Kabir Khan,Hindi,69.42,9.1,6538
+952,Zindagi Na Milegi Dobara 952,Romance,"Ranveer Singh, Shah Rukh Khan",Zoya Akhtar,Hindi,64.87,8.9,2725
+953,Zindagi Na Milegi Dobara 953,Adventure,"Kareena Kapoor, Katrina Kaif",Rajkumar Hirani,Hindi,63.7,5.4,8155
+954,Dilwale Dulhania Le Jayenge 954,Sports,"Kareena Kapoor, Katrina Kaif",Karan Johar,Hindi,91.22,8.1,8395
+955,Dangal 955,Biography,"Katrina Kaif, Alia Bhatt",Sanjay Leela Bhansali,Hindi,72.66,5.1,953
+956,Gully Boy 956,Historical,"Deepika Padukone, Salman Khan",Rajkumar Hirani,Hindi,70.03,7.8,5240
+957,Swades 957,Drama,"Shah Rukh Khan, Salman Khan",Zoya Akhtar,Hindi,75.82,9.4,2231
+958,Taare Zameen Par 958,Sports,"Kareena Kapoor, Deepika Padukone",Kabir Khan,Hindi,93.68,5.6,2942
+959,Gully Boy 959,Biography,"Ranveer Singh, Ranbir Kapoor",Karan Johar,Hindi,70.72,5.8,6282
+960,Taare Zameen Par 960,Comedy,"Aamir Khan, Priyanka Chopra",Anurag Kashyap,Hindi,82.36,7.8,1557
+961,Dilwale Dulhania Le Jayenge 961,Comedy,"Ranveer Singh, Salman Khan",Rajkumar Hirani,Hindi,70.05,6.9,4362
+962,Lagaan 962,Drama,"Kareena Kapoor, Salman Khan",Imtiaz Ali,Hindi,55.87,8.2,7229
+963,Barfi! 963,Adventure,"Deepika Padukone, Shah Rukh Khan",Zoya Akhtar,Hindi,85.68,5.9,4461
+964,Andaz Apna Apna 964,Adventure,"Katrina Kaif, Salman Khan",Ashutosh Gowariker,Hindi,92.82,7.7,4736
+965,Queen 965,Comedy,"Katrina Kaif, Salman Khan",Ashutosh Gowariker,Hindi,89.62,5.1,4389
+966,3 Idiots 966,Adventure,"Ranbir Kapoor, Kareena Kapoor",Imtiaz Ali,Hindi,84.21,7.1,269
+967,Dilwale Dulhania Le Jayenge 967,Historical,"Kareena Kapoor, Katrina Kaif",Zoya Akhtar,Hindi,85.67,8.2,9884
+968,Andaz Apna Apna 968,Drama,"Shah Rukh Khan, Alia Bhatt",Rajkumar Hirani,Hindi,52.61,9.2,7815
+969,Zindagi Na Milegi Dobara 969,Biography,"Priyanka Chopra, Aamir Khan",Rajkumar Hirani,Hindi,62.68,7.8,5056
+970,Chak De! India 970,Biography,"Salman Khan, Alia Bhatt",Rajkumar Hirani,Hindi,79.02,6.2,8353
+971,Dilwale Dulhania Le Jayenge 971,Biography,"Deepika Padukone, Salman Khan",Karan Johar,Hindi,65.87,7.4,2423
+972,Andaz Apna Apna 972,Drama,"Kareena Kapoor, Aamir Khan",Rakesh Omprakash Mehra,Hindi,74.96,9.4,4703
+973,Queen 973,Biography,"Katrina Kaif, Ranveer Singh",Farhan Akhtar,Hindi,80.65,8.4,4421
+974,Bajrangi Bhaijaan 974,Biography,"Katrina Kaif, Salman Khan",Sanjay Leela Bhansali,Hindi,86.84,7.2,2578
+975,Bajrangi Bhaijaan 975,Adventure,"Aamir Khan, Ranbir Kapoor",Rakesh Omprakash Mehra,Hindi,52.73,5.8,7804
+976,Andaz Apna Apna 976,Historical,"Deepika Padukone, Katrina Kaif",Karan Johar,Hindi,99.76,9.2,768
+977,Dilwale Dulhania Le Jayenge 977,Biography,"Alia Bhatt, Deepika Padukone",Kabir Khan,Hindi,74.65,8.8,2525
+978,Dangal 978,Biography,"Shah Rukh Khan, Ranbir Kapoor",Farhan Akhtar,Hindi,59.03,5.8,8435
+979,Taare Zameen Par 979,Romance,"Priyanka Chopra, Ranbir Kapoor",Imtiaz Ali,Hindi,99.9,5,9451
+980,Lagaan 980,Sports,"Shah Rukh Khan, Ranbir Kapoor",Kabir Khan,Hindi,83.85,9,525
+981,Andaz Apna Apna 981,Drama,"Katrina Kaif, Kareena Kapoor",Imtiaz Ali,Hindi,96.46,5.5,5400
+982,Lagaan 982,Action,"Shah Rukh Khan, Deepika Padukone",Kabir Khan,Hindi,72.7,9.3,9835
+983,Gully Boy 983,Action,"Kareena Kapoor, Aamir Khan",Imtiaz Ali,Hindi,97.54,6.5,9425
+984,Lagaan 984,Comedy,"Aamir Khan, Ranveer Singh",Sanjay Leela Bhansali,Hindi,89.91,8.3,9064
+985,Swades 985,Sports,"Shah Rukh Khan, Katrina Kaif",Farhan Akhtar,Hindi,58.9,9.3,6635
+986,Dangal 986,Action,"Ranbir Kapoor, Salman Khan",Ashutosh Gowariker,Hindi,88.97,6.3,2625
+987,Dangal 987,Romance,"Deepika Padukone, Katrina Kaif",Farhan Akhtar,Hindi,95.19,7.7,5982
+988,Gully Boy 988,Drama,"Kareena Kapoor, Alia Bhatt",Zoya Akhtar,Hindi,74.48,9,7905
+989,Andaz Apna Apna 989,Sports,"Shah Rukh Khan, Katrina Kaif",Sanjay Leela Bhansali,Hindi,80.69,7,7079
+990,Dangal 990,Action,"Alia Bhatt, Kareena Kapoor",Kabir Khan,Hindi,83.82,7.9,2640
+991,Zindagi Na Milegi Dobara 991,Adventure,"Alia Bhatt, Priyanka Chopra",Karan Johar,Hindi,64.54,7,7925
+992,Andaz Apna Apna 992,Historical,"Salman Khan, Ranveer Singh",Zoya Akhtar,Hindi,76.15,6.3,881
+993,Bajrangi Bhaijaan 993,Drama,"Aamir Khan, Alia Bhatt",Karan Johar,Hindi,75.53,6.9,7712
+994,Gully Boy 994,Romance,"Kareena Kapoor, Ranveer Singh",Imtiaz Ali,Hindi,54.09,7.3,1966
+995,Queen 995,Adventure,"Salman Khan, Priyanka Chopra",Ashutosh Gowariker,Hindi,52.26,6.9,4976
+996,PK 996,Adventure,"Deepika Padukone, Ranveer Singh",Sanjay Leela Bhansali,Hindi,98.34,8.9,3166
+997,3 Idiots 997,Historical,"Shah Rukh Khan, Ranveer Singh",Karan Johar,Hindi,71.69,5.1,6570
+998,Dangal 998,Action,"Salman Khan, Deepika Padukone",Kabir Khan,Hindi,84.59,8.9,9961
+999,Queen 999,Adventure,"Ranveer Singh, Kareena Kapoor",Ashutosh Gowariker,Hindi,90.23,5.4,2313
+1000,Sholay 1000,Comedy,"Shah Rukh Khan, Aamir Khan",Zoya Akhtar,Hindi,92.95,5.9,2478
